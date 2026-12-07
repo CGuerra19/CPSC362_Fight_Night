@@ -147,7 +147,8 @@ def validate(data):
         # The method counts have to add up to the record.
         for outcome, group in (("wins", "wins_by"), ("losses", "losses_by")):
             total = (f.get("record") or {}).get(outcome)
-            counts = [(f.get(group) or {}).get(m) for m in METHODS]
+            # "other" (a DQ, for example) is optional and only appears on losses.
+            counts = [(f.get(group) or {}).get(m) for m in METHODS] + [(f.get(group) or {}).get("other", 0)]
             if all(isinstance(c, int) for c in counts) and isinstance(total, int) and sum(counts) != total:
                 problems.append(f"{who}: {group} adds up to {sum(counts)} but record says {total} {outcome}")
 

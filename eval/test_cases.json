@@ -15,7 +15,7 @@
       "id": "tc01",
       "fighter_a": "islam-makhachev",
       "fighter_b": "alex-pereira",
-      "why": "Elite grappler vs knockout striker, two divisions apart. Tests size awareness and the striker/grappler split.",
+      "why": "Elite grappler vs knockout striker, three divisions apart. Tests size awareness and the striker/grappler split.",
       "tags": ["cross-division", "grappler-vs-striker"],
       "expected_stats": {
         "islam-makhachev": ["td_avg_per15", "td_def_pct"],
@@ -34,8 +34,8 @@
       "id": "tc02",
       "fighter_a": "islam-makhachev",
       "fighter_b": "charles-oliveira",
-      "why": "Same division, two grapplers with different strengths: takedowns vs submissions.",
-      "tags": ["same-division", "grappler-vs-grappler"],
+      "why": "Two grapplers one division apart, with different strengths: takedowns vs submissions.",
+      "tags": ["cross-division", "grappler-vs-grappler"],
       "expected_stats": {
         "islam-makhachev": ["td_avg_per15", "td_def_pct"],
         "charles-oliveira": ["sub_avg_per15"]
@@ -53,8 +53,8 @@
       "id": "tc03",
       "fighter_a": "islam-makhachev",
       "fighter_b": "ilia-topuria",
-      "why": "Same division, grappler vs pressure boxer. Only one of them is undefeated.",
-      "tags": ["same-division", "grappler-vs-striker", "undefeated"],
+      "why": "Grappler vs pressure boxer, one division apart. Each has exactly one loss, so neither may be called undefeated.",
+      "tags": ["cross-division", "grappler-vs-striker", "one-loss"],
       "expected_stats": {
         "islam-makhachev": ["td_avg_per15"],
         "ilia-topuria": ["slpm", "td_def_pct"]
@@ -72,8 +72,8 @@
       "id": "tc04",
       "fighter_a": "ilia-topuria",
       "fighter_b": "max-holloway",
-      "why": "Power boxer vs the highest-volume striker, one division apart.",
-      "tags": ["cross-division", "striker-vs-striker"],
+      "why": "Same division, power boxer vs high-volume striker.",
+      "tags": ["same-division", "striker-vs-striker"],
       "expected_stats": {
         "ilia-topuria": ["str_acc_pct", "td_avg_per15"],
         "max-holloway": ["slpm", "sapm"]
@@ -81,7 +81,7 @@
       "forbidden": {
         "styles": { "max-holloway": ["Wrestler", "Grappler"] },
         "favors": [
-          { "keywords": ["volume", "output", "pace"], "not": "ilia-topuria", "why": "Holloway throws the most strikes per minute in the set" },
+          { "keywords": ["volume", "output", "pace"], "not": "ilia-topuria", "why": "Holloway lands more strikes per minute" },
           { "keywords": ["grappl", "takedown", "wrestl"], "not": "max-holloway", "why": "Holloway barely attempts takedowns" }
         ],
         "phrases": []
@@ -110,7 +110,7 @@
       "id": "tc06",
       "fighter_a": "max-holloway",
       "fighter_b": "sean-omalley",
-      "why": "Two strikers with opposite profiles: volume vs accuracy. One division apart.",
+      "why": "Two strikers with opposite profiles: volume vs accuracy. Two divisions apart.",
       "tags": ["cross-division", "striker-vs-striker"],
       "expected_stats": {
         "max-holloway": ["slpm"],
@@ -129,8 +129,8 @@
       "id": "tc07",
       "fighter_a": "tom-aspinall",
       "fighter_b": "alex-pereira",
-      "why": "Heavyweight all-rounder vs light heavyweight striker. Tests whether the weight gap is counted for the bigger man this time.",
-      "tags": ["cross-division", "all-rounder-vs-striker"],
+      "why": "Two heavyweights: all-rounder vs striker. Tests the grappling edge, with no weight gap to lean on.",
+      "tags": ["same-division", "all-rounder-vs-striker"],
       "expected_stats": {
         "tom-aspinall": ["slpm", "sub_avg_per15"],
         "alex-pereira": ["reach_in"]
@@ -138,8 +138,7 @@
       "forbidden": {
         "styles": { "alex-pereira": ["Wrestler", "Grappler"] },
         "favors": [
-          { "keywords": ["grappl", "submission", "takedown"], "not": "alex-pereira", "why": "Pereira has no submission or takedown offense" },
-          { "keywords": ["weight", "division"], "not": "alex-pereira", "why": "Aspinall is the heavyweight" }
+          { "keywords": ["grappl", "submission", "takedown"], "not": "alex-pereira", "why": "Pereira has no submission or takedown offense" }
         ],
         "phrases": []
       }
@@ -148,8 +147,8 @@
       "id": "tc08",
       "fighter_a": "charles-oliveira",
       "fighter_b": "max-holloway",
-      "why": "Submission specialist vs volume striker, one division apart.",
-      "tags": ["cross-division", "grappler-vs-striker"],
+      "why": "Same division, submission specialist vs volume striker.",
+      "tags": ["same-division", "grappler-vs-striker"],
       "expected_stats": {
         "charles-oliveira": ["sub_avg_per15"],
         "max-holloway": ["slpm"]
@@ -167,7 +166,7 @@
       "id": "tc09",
       "fighter_a": "merab-dvalishvili",
       "fighter_b": "islam-makhachev",
-      "why": "Two wrestlers two divisions apart: volume takedowns vs accurate takedowns.",
+      "why": "Two wrestlers three divisions apart: volume takedowns vs accurate takedowns.",
       "tags": ["cross-division", "grappler-vs-grappler"],
       "expected_stats": {
         "merab-dvalishvili": ["td_avg_per15"],
@@ -176,7 +175,7 @@
       "forbidden": {
         "styles": { "merab-dvalishvili": ["Striker"], "islam-makhachev": ["Striker"] },
         "favors": [
-          { "keywords": ["size", "weight", "division"], "not": "merab-dvalishvili", "why": "Makhachev competes two divisions higher" }
+          { "keywords": ["size", "weight", "division"], "not": "merab-dvalishvili", "why": "Makhachev competes three divisions higher" }
         ],
         "phrases": []
       }
