@@ -1,54 +1,145 @@
 # Fight Night Analyzer
 
-CPSC 362 term project. A Flask web app that takes two active UFC fighters and
-produces an AI-generated matchup analysis through a multi-stage LLM pipeline.
+CPSC 362 term project by Cherise Guerra.
 
-The app is the vehicle; the graded substance is the V1 - V4 pipeline iteration
-study and the evaluation harness that measures whether each version actually
-improved (epic FNA-4).
+A web app that takes two UFC fighters and writes an AI breakdown of the
+matchup: each fighter's strengths and weaknesses, the key factors in the
+fight, each fighter's path to victory, and a predicted winner.
 
-> Provisional README. The full version is FNA-33.
+Behind the page is a two-stage AI pipeline. The project built four versions
+of that pipeline (v1 to v4) and an evaluation harness that measures whether
+each version actually improved. The results are in
+[eval/results/summary.md](eval/results/summary.md).
 
-## Setup
+## Quick start (about 5 minutes)
+
+You need Python 3.10 or newer.
+
+**Linux / macOS**
 
 ```bash
+git clone https://github.com/CGuerra19/CPSC362_Fight_Night.git
+cd CPSC362_Fight_Night
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env     # then fill in a key, or leave LLM_PROVIDER=demo
+cp .env.example .env
 python main.py
 ```
 
-Open http://127.0.0.1:5000
+**Windows (PowerShell)**
 
-## Endpoints
+```powershell
+git clone https://github.com/CGuerra19/CPSC362_Fight_Night.git
+cd CPSC362_Fight_Night
+python -m venv venv
+venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+copy .env.example .env
+python main.py
+```
 
-| Route | Status |
-|---|---|
-| `GET /` | Working - the web page (FNA-3) |
-| `GET /api/fighters?q=&limit=` | Working - autocomplete (FNA-7) |
-| `GET /api/health` | Working - config and data-verification status |
-| `POST /api/matchup` | Working - runs a matchup through the pipeline (FNA-15) |
+Then open **http://127.0.0.1:5000** in a browser.
 
-`POST /api/matchup` takes `{"fighter_a": "<id>", "fighter_b": "<id>"}`, plus an
-optional `"version"` (`v1`-`v4`, default `PIPELINE_VERSION`) and an optional
-`"api_key"` (a user's own Groq key, used for that request only and never stored).
-It returns both Stage 1 profiles, the Stage 2 analysis, and a `cross_division`
-flag. Errors come back as `{"error": "<one plain sentence>"}`.
+## Using the app
 
-## Pipeline versions (FNA-14)
+1. Type a fighter's name in each box and pick from the suggestions.
+2. Click **Analyze**.
 
-Each version adds one change to the one before it, so the eval (FNA-4) can tie
-a score change to a single cause. Pick one with `PIPELINE_VERSION` in `.env`.
+### Demo mode (no API key needed)
+
+Out of the box the app runs in **demo mode**. The page shows a row of demo
+matchups. Click one, then Analyze, and a saved analysis appears right away.
+These are real outputs from the pipeline, saved during the evaluation.
+
+Any other matchup needs an API key, and the page will say so.
+
+### Live mode (free Groq key)
+
+1. Make a free account at https://console.groq.com and create an API key.
+2. Either:
+   - paste it on the page under **Use your own API key** (used for that one
+     request and never saved), or
+   - put it in `.env` so every request uses it:
+
+     ```
+     LLM_PROVIDER=groq
+     GROQ_API_KEY=gsk_your_key_here
+     ```
+
+     and restart `python main.py`.
+
+A live analysis takes 20 to 60 seconds. Groq's free tier allows about one
+analysis per minute; a second one sooner may wait or show a "busy" message.
+
+## How it works
+
+```
+fighter stats ──► Stage 1 (one call per fighter) ──► two FighterProfiles
+                                                          │
+                                                          ▼
+                                    Stage 2 ──► MatchupAnalysis (winner, factors, paths)
+```
+
+- **Stage 1** turns one fighter's raw stats into a profile: style, strengths,
+  weaknesses, and the key stats with what each one means.
+- **Stage 2** compares the two profiles and picks a winner.
+- Every AI reply is checked against a strict schema. A reply that breaks it
+  is sent back once with the list of problems.
+
+### Pipeline versions
+
+Each version adds one change to the one before it, so a change in the scores
+can be tied to a single cause.
 
 | Version | Change |
 |---|---|
-| v1 | Plain prompts (baseline) |
-| v2 | + explains what each stat means, + gives Stage 2 both divisions |
+| v1 | Plain prompts (the baseline) |
+| v2 | + explains what each stat means, + tells Stage 2 both fighters' divisions |
 | v3 | + Groq strict schema mode, + temperature 0 |
 | v4 | + every key factor must cite the stats it rests on |
 
+The web app runs the version named by `PIPELINE_VERSION` in `.env`.
+
+## Tests
+
+```bash
+python -m unittest discover tests -v
+```
+
+23 test cases covering the page, fighter search, input checks, demo mode,
+live mode with every kind of AI failure (broken reply, busy, daily limit used
+up, bad key), the fighter data rules, and the eval checks. They need no API
+key or internet: the AI is replaced by a fake that replays a saved answer.
+
+## Evaluation
+
+The eval runs 10 labeled matchups (`eval/test_cases.json`) through all four
+versions and scores every result three ways:
+
+| Check | What it measures | How |
+|---|---|---|
+| Fact coverage | Are the quoted stats correct, and are the important ones there? | Code compares every cited number with `fighters.json` |
+| Forbidden claims | Does it say things the data rules out (wrong style, edge given to the wrong fighter, "undefeated" for someone with losses)? | Code, rules per test case |
+| Judge | Is it grounded, well reasoned, and clear? (1-5 each) | A second AI model (Qwen) that never sees which version wrote it |
+
+Who would really win a fight is deliberately **not** scored. That measures
+luck, not the quality of the analysis.
+
+```bash
+python -m eval.run_eval              # run every case through every version
+python -m eval.run_eval --summary    # print the score table
+python -m eval.make_demo             # copy the results into the demo set
+```
+
+Results save after every run to `eval/results/results.jsonl`. Groq's free
+tier has a daily limit, so a full sweep may stop partway; running the same
+command again picks up where it stopped.
+
 ## Managing fighters
+
+The fighter stats come from ufc.com athlete pages (loss methods from
+Wikipedia), last updated 2026-12-06.
 
 ```bash
 python manage.py list                                  # one line per fighter
@@ -61,37 +152,56 @@ python manage.py validate                              # check the whole file
 
 Every change is validated before it is saved.
 
-## Layout
+## API
+
+| Route | What it does |
+|---|---|
+| `GET /` | The web page |
+| `GET /api/fighters?q=hol` | Name autocomplete |
+| `POST /api/matchup` | Runs a matchup. Body: `{"fighter_a": "<id>", "fighter_b": "<id>"}`, optional `"version"` (v1-v4) and `"api_key"` |
+| `GET /api/demo` | The matchups available in demo mode |
+| `GET /api/health` | Configuration and data status |
+
+Errors come back as `{"error": "<one plain sentence>"}`.
+
+## Project layout
 
 ```
+main.py                 start the app: python main.py
+manage.py               fighter database command-line tool
 app/
-  __init__.py          application factory (FNA-6)
-  routes.py            HTTP layer (FNA-7, FNA-15)
+  routes.py             web routes
   data/
-    fighters.json      fighter database (FNA-8)
-    load_fighters.py   data-access layer (FNA-9)
+    fighters.json       fighter stats
+    load_fighters.py    the only code that reads or writes fighters.json
+    demo_results.json   saved analyses for demo mode
+    demo_cache.py       looks up demo results
   pipeline/
-    schemas.py         output contracts for both stages (FNA-10, FNA-11)
-    llm.py             provider client: Groq / demo (FNA-12)
-    stage1.py          stats -> FighterProfile (FNA-12)
-    stage2.py          two profiles -> MatchupAnalysis (FNA-13)
-    guard.py           re-ask on bad output, user-facing errors (FNA-16)
-    versions.py        v1 - v4 settings (FNA-14)
-    dispatcher.py      run_matchup(): one call runs any version (FNA-14)
-  templates/           index.html: page layout (FNA-17)
-  static/              app.js: autocomplete, results, loading, errors (FNA-18 - 21)
-                       style.css (FNA-22)
-eval/                  harness and test cases (FNA-29, FNA-30)
-manage.py              fighter database CLI
+    stage1.py           stats -> FighterProfile
+    stage2.py           two profiles -> MatchupAnalysis
+    schemas.py          the output rules both stages must follow
+    llm.py              talks to Groq, retries rate limits
+    guard.py            re-asks on a bad reply, plain-English errors
+    versions.py         v1-v4 settings
+    dispatcher.py       runs one matchup through any version
+  templates/index.html  page layout
+  static/               app.js (page behavior), style.css
+eval/
+  test_cases.json       10 labeled matchups
+  checks.py             fact coverage and forbidden-claim checks
+  judge.py              the AI judge
+  run_eval.py           runs the sweep and writes the results
+  make_demo.py          copies results into demo mode
+  results/              results.jsonl and summary.md
+tests/
+  test_app.py           23 app test cases (python -m unittest discover tests -v)
 ```
 
-Nothing outside `data/load_fighters.py` reads or writes the JSON directly, so the storage
-layer can move to SQLite without touching the rest of the app.
+## Troubleshooting
 
-## Known gap
-
-`fighters.json` currently holds **unverified placeholder statistics**. They
-exercise the schema and autocomplete but are not accurate. They must be
-re-sourced from ufcstats.com and flipped to `verified: true` before any scored
-eval run, or fact-coverage and forbidden-claim scoring are meaningless.
-`GET /api/health` reports this state.
+| Problem | Fix |
+|---|---|
+| "This matchup isn't in the demo set" | Pick a demo matchup, or add a Groq key (see Live mode) |
+| "The AI service is busy" | Free tier per-minute limit. Wait a minute and try again |
+| "The AI service rejected the API key" | Check the key was copied in full, with no spaces |
+| Port 5000 already in use | Stop the other program, or change the port in `main.py` |
