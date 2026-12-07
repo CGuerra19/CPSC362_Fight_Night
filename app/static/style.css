@@ -118,6 +118,20 @@ input:disabled { opacity: 0.6; }
 .own-key summary { cursor: pointer; }
 .own-key label { margin-top: 0.6rem; }
 
+.demo-box { margin-top: 1.25rem; color: var(--muted); font-size: 0.9rem; text-align: center; }
+.demo-box p { margin: 0 0 0.5rem; }
+.demo-pairs { display: flex; flex-wrap: wrap; gap: 0.4rem; justify-content: center; }
+.demo-pair {
+  padding: 0.3rem 0.7rem;
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.demo-pair:hover { border-color: var(--accent); }
+
 /* ---- Error banner (FNA-21) ----------------------------------------------- */
 
 .error-banner {

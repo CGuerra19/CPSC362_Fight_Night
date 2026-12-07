@@ -37,6 +37,12 @@
       <button id="analyze-btn" type="submit">Analyze</button>
       <p id="loading-note" class="loading-note" hidden>This can take up to a minute.</p>
 
+      <!-- Demo mode: shown only when the app has no API key. -->
+      <div id="demo-box" class="demo-box" hidden>
+        <p>Demo mode: no API key needed for these matchups.</p>
+        <div id="demo-pairs" class="demo-pairs"></div>
+      </div>
+
       <details class="own-key">
         <summary>Use your own API key</summary>
         <label for="api-key">Groq API key (used for this request only, never saved)</label>

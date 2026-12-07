@@ -4,7 +4,7 @@ from functools import partial
 
 from flask import Blueprint, current_app, jsonify, render_template, request
 
-from .data import load_fighters
+from .data import demo_cache, load_fighters
 from .pipeline import guard, llm
 from .pipeline.dispatcher import run_matchup
 from .pipeline.schemas import ContractError
@@ -47,6 +47,7 @@ def api_health():
             "ok": True,
             "provider": current_app.config["LLM_PROVIDER"],
             "pipeline_version": current_app.config["PIPELINE_VERSION"],
+            "demo": _demo_mode(),
             "data": load_fighters.data_status(),
         }
     )
@@ -87,6 +88,13 @@ def api_matchup():
     api_key = (body.get("api_key") or "").strip()
     if api_key:
         complete = partial(llm.complete, provider="groq", api_key=api_key)
+    elif _demo_mode():
+        # No key anywhere: serve a saved result instead of calling the AI.
+        saved = demo_cache.lookup(id_a, id_b, version)
+        if saved is None:
+            return jsonify({"error": "This matchup isn't in the demo set. Pick one of the demo matchups, "
+                                     "or paste a free Groq key under 'Use your own API key'."}), 404
+        return jsonify({**saved, "demo": True})
 
     try:
         return jsonify(run_matchup(fighter_a, fighter_b, version, complete))
@@ -95,8 +103,18 @@ def api_matchup():
         return jsonify({"error": guard.user_message(e)}), _status(e)
 
 
+@bp.get("/api/demo")
+def api_demo():
+    """The matchups demo mode can show without a key."""
+    return jsonify({"demo": _demo_mode(), "pairs": demo_cache.pairs()})
+
+
+def _demo_mode():
+    return current_app.config["LLM_PROVIDER"] == "demo"
+
+
 def _status(err):
     """HTTP status for a pipeline failure."""
     if isinstance(err, llm.LLMError):
-        return {"rate_limit": 429, "auth": 401, "config": 503, "unavailable": 503}.get(err.kind, 502)
+        return {"rate_limit": 429, "quota": 429, "auth": 401, "config": 503, "unavailable": 503}.get(err.kind, 502)
     return 502  # ContractError: the AI answered, but not usefully

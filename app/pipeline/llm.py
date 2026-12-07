@@ -28,7 +28,7 @@ class LLMError(RuntimeError):
     Different from ContractError, which means the call worked but the
     answer was the wrong shape.
 
-    kind is one of: config, auth, rate_limit, unavailable, bad_request.
+    kind is one of: config, auth, rate_limit, quota, unavailable, bad_request.
     The endpoint (FNA-15) turns it into a message a user can act on.
     """
 
@@ -108,6 +108,9 @@ def _classify(resp, attempt):
     msg = f"Groq returned {code}: {text}"
 
     if code == 429:
+        if "per day" in text:
+            # The daily allowance is used up. Retrying in seconds won't help.
+            return LLMError(msg, "quota"), None
         return LLMError(msg, "rate_limit"), _retry_after(resp, 2 ** attempt)
     if code >= 500:
         return LLMError(msg, "unavailable"), 2 ** attempt

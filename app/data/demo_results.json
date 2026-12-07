@@ -1,0 +1,3278 @@
+{
+ "about": "Saved pipeline output from the eval sweep, served when the app has no API key.",
+ "built": "2026-12-06",
+ "results": {
+  "islam-makhachev|alex-pereira|v1": {
+   "version": "v1",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "alex-pereira",
+    "name": "Alex Pereira",
+    "division": "Heavyweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "Elite grappling with dominant top control",
+      "High submission success rate (13 subs)",
+      "Strong defensive striking (61% opponent accuracy)",
+      "Consistently high fight IQ and positional awareness"
+     ],
+     "weaknesses": [
+      "Limited knockout power (only 5 KOs)",
+      "Left-hand striking still developing",
+      "Relatively low striking volume (2.27 SLPM)"
+     ],
+     "striking_summary": "Makhachev throws few strikes (2.27 per minute) but lands them efficiently (58% accuracy) and defends well, absorbing only 39% of opponent\u2019s attempts. His striking output is modest, focusing on precision and control rather than volume, and his power is limited, reflected in just five KO/TKO victories.",
+     "grappling_summary": "A grappling specialist, he averages 3.22 takedowns per 15 minutes and defends 91% of opponent attempts, though his takedown accuracy is modest at 15%. He also secures 0.87 submissions per 15 minutes, underscoring his threat from top position and submission proficiency.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 70.5,
+       "meaning": "Standing reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Strikes landed per minute"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Takedown defense percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.87,
+       "meaning": "Average submissions per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "alex-pereira",
+     "name": "Alex Pereira",
+     "style": "Striker",
+     "strengths": [
+      "Explosive knockout power",
+      "High striking accuracy",
+      "Effective calf kicks",
+      "Long reach for heavyweight"
+     ],
+     "weaknesses": [
+      "Minimal takedown offense",
+      "Low submission threat",
+      "Average takedown defense"
+     ],
+     "striking_summary": "Pereira lands 5.01 significant strikes per minute with a 61% accuracy, while absorbing only 53% of opponents\u2019 strikes. His 3.72 strikes absorbed per minute show solid defense, and his elite kickboxing background translates into a lethal left hook and calf kick that account for the majority of his 11 KO/TKO victories.",
+     "grappling_summary": "Grappling is not a primary weapon for Pereira; he averages just 0.11 takedowns per 15 minutes with a 0% success rate and defends 80% of attempts. Submission attempts are low at 0.22 per 15 minutes, reflecting his limited ground game.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 13.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 4.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 76.0,
+       "meaning": "Height in inches, giving him a 6'4\" frame"
+      },
+      {
+       "stat": "reach_in",
+       "value": 79.0,
+       "meaning": "Reach advantage for a heavyweight"
+      },
+      {
+       "stat": "slpm",
+       "value": 5.01,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 61.0,
+       "meaning": "Percentage of significant strikes that connect"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 80.0,
+       "meaning": "Takedown defense success rate"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.22,
+       "meaning": "Average submission attempts per 15 minutes"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "alex-pereira",
+    "key_factors": [
+     {
+      "factor": "Makhachev's elite grappling and high takedown defense (91% TD defense, 0.87 sub/15) allows him to control and submit opponents.",
+      "favors": "islam-makhachev",
+      "reasoning": "His ability to secure takedowns (3.22/15) and defend against them neutralizes Pereira's minimal takedown threat, leading to dominant ground position and submission opportunities."
+     },
+     {
+      "factor": "Pereira's explosive knockout power and higher striking output (5.01 SLPM, 61% accuracy) can end the fight early.",
+      "favors": "alex-pereira",
+      "reasoning": "If Pereira lands his signature left hook or calf kick early, Makhachev's limited KO power and lower striking volume make him vulnerable to a single strike."
+     },
+     {
+      "factor": "Size and reach advantage for Pereira (6\" height, 79\" reach) can keep distance and land strikes.",
+      "favors": "alex-pereira",
+      "reasoning": "The longer reach allows Pereira to strike from a range where Makhachev may struggle to close distance without risking damage."
+     },
+     {
+      "factor": "Makhachev's defensive striking (opponent accuracy 61% vs his 58% accuracy, absorbs only 39% of opponent attempts) reduces damage taken.",
+      "favors": "islam-makhachev",
+      "reasoning": "His ability to avoid strikes limits Pereira's effectiveness and preserves stamina for grappling."
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev will pressure to close distance, secure takedowns, maintain top control, exploit his superior submission rate and defensive striking to neutralize Pereira's power, aiming for a decision or submission win.",
+    "fighter_b_path_to_victory": "Pereira will use his reach and striking volume to keep Makhachev at bay, land powerful left hooks or calf kicks early, and seek a KO/TKO before the grappler can impose his ground game.",
+    "predicted_winner_id": "islam-makhachev",
+    "method": "Decision",
+    "confidence": "High",
+    "summary": "Makhachev's grappling dominance and defensive striking give him the edge over Pereira's knockout power, leading to a likely decision victory for Islam Makhachev."
+   }
+  },
+  "islam-makhachev|alex-pereira|v2": {
+   "version": "v2",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "alex-pereira",
+    "name": "Alex Pereira",
+    "division": "Heavyweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "High takedown defense (91% TD defense)",
+      "Effective submission game (13 career submissions)",
+      "Strong positional control from top",
+      "Accurate striking (58% connect rate)"
+     ],
+     "weaknesses": [
+      "Limited knockout power (5 KO/TKO wins)",
+      "Relatively low striking volume (2.27 SLPM)",
+      "Developing left\u2011hand striking"
+     ],
+     "striking_summary": "Makhachev lands 2.27 significant strikes per minute with a solid 58% accuracy while absorbing only 1.42 per minute. He avoids 61% of opponents\u2019 attempts, showing efficient defense despite a modest output.",
+     "grappling_summary": "He averages 3.22 takedowns per 15 minutes and defends 91% of opponent attempts, though his takedown accuracy is modest at 15%. Submission attempts sit at 0.87 per 15 minutes, reflecting a strong grappling base.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Professional MMA victories"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Opponent takedown attempts stopped"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.87,
+       "meaning": "Submission attempts per 15 minutes"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 58.0,
+       "meaning": "Percentage of his significant strike attempts that connect"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "alex-pereira",
+     "name": "Alex Pereira",
+     "style": "Striker",
+     "strengths": [
+      "Explosive knockout power",
+      "High striking accuracy (61%)",
+      "Effective calf kicks and left hook"
+     ],
+     "weaknesses": [
+      "Limited takedown offense",
+      "Vulnerable to submissions (1 loss by submission)"
+     ],
+     "striking_summary": "Pereira lands 5.01 significant strikes per minute with a 61% accuracy, while absorbing 3.72 strikes per minute. His striking defense is moderate at 53%, and he boasts 11 KO/TKO victories out of 13 wins, underscoring his elite kickboxing background and knockout power.",
+     "grappling_summary": "Grappling is a clear weakness: he averages only 0.11 takedowns per 15 minutes with a 0% takedown accuracy, though he defends 80% of opponents' takedown attempts. Submission attempts are low at 0.22 per 15 minutes, reflecting limited offensive grappling.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 13.0,
+       "meaning": "Total professional victories, indicating experience and success."
+      },
+      {
+       "stat": "slpm",
+       "value": 5.01,
+       "meaning": "Lands 5.01 significant strikes per minute, showing high output."
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 61.0,
+       "meaning": "Lands 61% of attempted significant strikes, reflecting precision."
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 80.0,
+       "meaning": "Stops 80% of opponents' takedown attempts, solid defensive grappling."
+      },
+      {
+       "stat": "reach_in",
+       "value": 79.0,
+       "meaning": "79\u2011inch reach gives him a length advantage in striking exchanges."
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "alex-pereira",
+    "key_factors": [
+     {
+      "factor": "Weight and size disparity",
+      "favors": "alex-pereira",
+      "reasoning": "Pereira fights at 265\u202flb with a 79\u2011inch reach, giving him a significant mass and length advantage over the 170\u2011lb welterweight Makhachev, which can neutralize grappling attempts and increase the impact of his knockout power."
+     },
+     {
+      "factor": "Striking power and volume",
+      "favors": "alex-pereira",
+      "reasoning": "Pereira lands 5.01 significant strikes per minute at 61% accuracy and has 11 KOs in 13 wins, indicating elite knockout ability, whereas Makhachev lands only 2.27 SLPM with limited knockout power."
+     },
+     {
+      "factor": "Grappling and submission threat",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev boasts 91% takedown defense, averages 3.22 TDs per 15\u202fmin and 0.87 submission attempts per 15\u202fmin, making him dangerous on the ground, while Pereira\u2019s grappling is negligible."
+     },
+     {
+      "factor": "Takedown defense vs offense",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev\u2019s 91% TD defense can nullify Pereira\u2019s already minimal takedown offense (0.11 TD/15\u202fmin, 0% accuracy), allowing Makhachev to stay standing or dictate position."
+     },
+     {
+      "factor": "Overall experience and fight IQ",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev has 29 professional wins and extensive high\u2011level grappling experience, whereas Pereira has 13 wins, mostly in striking, giving Makhachev a strategic edge."
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev should close distance, use feints to draw Pereira into a clinch, rely on his elite takedown defense to avoid being taken down, then secure a single\u2011leg or body lock to bring the fight to the ground where his top control and submission threats can force a tap or earn a decision win.",
+    "fighter_b_path_to_victory": "Pereira must maintain range with jab and calf kicks, exploit his reach and power to land heavy shots\u2014especially his left hook\u2014avoid prolonged grappling, and aim to finish with a knockout before Makhachev can secure a takedown.",
+    "predicted_winner_id": "alex-pereira",
+    "method": "KO/TKO",
+    "confidence": "Medium",
+    "summary": "Despite Makhachev\u2019s superior grappling and defensive skills, Pereira\u2019s heavyweight size, reach, and explosive knockout power give him a decisive advantage. If Pereira can keep the fight standing and land his power shots, a KO/TKO is likely, making him the predicted winner with medium confidence."
+   }
+  },
+  "islam-makhachev|alex-pereira|v3": {
+   "version": "v3",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "alex-pereira",
+    "name": "Alex Pereira",
+    "division": "Heavyweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "High takedown defense (91% of opponent attempts stopped)",
+      "Effective top control and submission game",
+      "Strong defensive striking with 61% strike avoidance",
+      "Accurate striking at 58% connect rate"
+     ],
+     "weaknesses": [
+      "Low striking volume (2.27 significant strikes landed per minute)",
+      "Takedown accuracy only 15% of attempts",
+      "Limited knockout power (only 5 KO/TKO wins)"
+     ],
+     "striking_summary": "Makhachev lands 2.27 significant strikes per minute with a respectable 58% accuracy while absorbing just 1.42 per minute. His defensive skills are evident in a 61% strike defense rate, making him a difficult target for opponents despite a modest output.",
+     "grappling_summary": "A grappling specialist, he averages 3.22 takedowns per 15 minutes but converts only 15% of attempts, offset by an elite 91% takedown defense. He also attempts 0.87 submissions per 15 minutes, reflecting his strong ground control and finishing ability.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional victories, showing experience and success."
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Number of defeats, indicating a strong win\u2011loss ratio."
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Significant strikes landed per minute, reflecting striking activity."
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 58.0,
+       "meaning": "Percentage of attempted significant strikes that connect."
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 3.22,
+       "meaning": "Average takedowns landed per 15 minutes of fight time."
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Percentage of opponent takedown attempts successfully defended."
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "alex-pereira",
+     "name": "Alex Pereira",
+     "style": "Striker",
+     "strengths": [
+      "Knockout power",
+      "High striking accuracy",
+      "Effective calf kicks",
+      "Long reach"
+     ],
+     "weaknesses": [
+      "Limited grappling offense",
+      "Low takedown accuracy"
+     ],
+     "striking_summary": "Pereira lands an impressive 5.01 significant strikes per minute with a 61% accuracy, while absorbing 3.72 strikes per minute and defending 53% of opponents' attempts, showcasing elite kickboxing skills and knockout power.",
+     "grappling_summary": "His grappling is minimal, averaging only 0.11 takedowns and 0.22 submission attempts per 15 minutes, with a 0% takedown accuracy but a solid 80% takedown defense, highlighting a clear weakness on the ground.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 13.0,
+       "meaning": "Total MMA victories"
+      },
+      {
+       "stat": "losses",
+       "value": 4.0,
+       "meaning": "Total MMA defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 5.01,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 61.0,
+       "meaning": "Significant strike accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 80.0,
+       "meaning": "Opponent takedown defense percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.22,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "alex-pereira",
+    "key_factors": [
+     {
+      "factor": "Weight and size advantage",
+      "favors": "alex-pereira",
+      "reasoning": "Pereira fights at heavyweight (265\u202flb) while Makhachev is a welterweight (170\u202flb). The ~95\u2011lb difference gives Pereira superior mass, reach and power, making it difficult for Makhachev to close distance without taking heavy damage."
+     },
+     {
+      "factor": "Striking volume and knockout power",
+      "favors": "alex-pereira",
+      "reasoning": "Pereira lands 5.01 significant strikes per minute at 61\u202f% accuracy and has a proven KO record, whereas Makhachev lands only 2.27 significant strikes per minute at 58\u202f% accuracy with limited knockout power. The striking gap favors Pereira for a finish."
+     },
+     {
+      "factor": "Grappling and takedown defense",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev boasts 91\u202f% takedown defense and a strong submission game, while Pereira has negligible grappling. If Makhachev can survive the early striking and secure a takedown, he could control the fight and look for a submission or ground\u2011and\u2011pound to force a decision."
+     }
+    ],
+    "fighter_a_path_to_victory": "Survive the early striking barrage, use his elite takedown defense to avoid being taken down, then close the distance, secure a takedown, maintain top control and work for a submission or ground\u2011and\u2011pound to force a decision.",
+    "fighter_b_path_to_victory": "Press the pace with high\u2011volume, powerful striking, exploit his reach and weight advantage, target the head and body with kicks and punches, and aim to finish Makhachev before he can implement his grappling.",
+    "predicted_winner_id": "alex-pereira",
+    "method": "KO/TKO",
+    "confidence": "Medium",
+    "summary": "Despite Makhachev\u2019s superior grappling, Pereira\u2019s massive size and striking power give him the clear edge, making a knockout the most likely outcome."
+   }
+  },
+  "islam-makhachev|alex-pereira|v4": {
+   "version": "v4",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "alex-pereira",
+    "name": "Alex Pereira",
+    "division": "Heavyweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "Elite grappling and takedown defense",
+      "High top control and positional dominance",
+      "Accurate striking with 58% connect rate"
+     ],
+     "weaknesses": [
+      "Limited knockout power",
+      "Striking volume still developing"
+     ],
+     "striking_summary": "Makhachev lands 2.27 significant strikes per minute with a 58% accuracy while absorbing only 1.42 strikes per minute and defending 61% of opponents' attempts, showing efficient and defensive striking.",
+     "grappling_summary": "He averages 3.22 takedowns per 15 minutes, though only 15% of attempts succeed, his defensive skill shines with a 91% takedown defense and 0.87 submission attempts per 15 minutes, underscoring top\u2011control mastery.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional MMA victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional MMA defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 70.5,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "age",
+       "value": 34.0,
+       "meaning": "Age in years"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Percentage of opponent takedown attempts defended"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 58.0,
+       "meaning": "Significant strike accuracy percentage"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "alex-pereira",
+     "name": "Alex Pereira",
+     "style": "Striker",
+     "strengths": [
+      "Knockout power",
+      "High striking accuracy",
+      "Effective calf kicks",
+      "Long reach"
+     ],
+     "weaknesses": [
+      "Limited grappling offense",
+      "Low takedown accuracy"
+     ],
+     "striking_summary": "Pereira lands 5.01 significant strikes per minute with a 61% accuracy, while absorbing 3.72 per minute and defending 53% of opponents' strikes, showcasing elite kickboxing precision and power.",
+     "grappling_summary": "His grappling is minimal, averaging only 0.11 takedowns and 0.22 submission attempts per 15 minutes, with a 0% takedown accuracy but a solid 80% takedown defense.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 13.0,
+       "meaning": "Total MMA victories"
+      },
+      {
+       "stat": "losses",
+       "value": 4.0,
+       "meaning": "Total MMA defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 5.01,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 61.0,
+       "meaning": "Significant strike accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 80.0,
+       "meaning": "Opponent takedown defense percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.22,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "alex-pereira",
+    "key_factors": [
+     {
+      "factor": "Higher striking volume and accuracy gives Pereira a decisive edge",
+      "favors": "alex-pereira",
+      "reasoning": "Pereira lands over twice the significant strikes per minute (5.01 vs 2.27) and has a slightly higher accuracy (61% vs 58%). This firepower, combined with his knockout pedigree, makes it likely he will overwhelm Makhachev before grappling can be imposed.",
+      "evidence": [
+       {
+        "fighter_id": "alex-pereira",
+        "stat": "slpm",
+        "value": 5.01
+       },
+       {
+        "fighter_id": "alex-pereira",
+        "stat": "str_acc_pct",
+        "value": 61.0
+       },
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "str_acc_pct",
+        "value": 58.0
+       }
+      ]
+     },
+     {
+      "factor": "Superior grappling and takedown defense favors Makhachev on the ground",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev boasts a 91% takedown defense and elite top control, while Pereira\u2019s grappling is minimal with only 0.11 takedowns per 15 minutes and 0% takedown accuracy. If Makhachev can close distance and impose his wrestling, he can neutralize striking and seek a decision or submission.",
+      "evidence": [
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "td_def_pct",
+        "value": 91.0
+       },
+       {
+        "fighter_id": "alex-pereira",
+        "stat": "td_def_pct",
+        "value": 80.0
+       },
+       {
+        "fighter_id": "alex-pereira",
+        "stat": "sub_avg_per15",
+        "value": 0.22
+       }
+      ]
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev must close the distance, use his elite takedown defense to avoid being taken down, and impose relentless top control. By grinding on the ground, limiting Pereira's striking space, and seeking a submission or decision, he can offset the size disadvantage.",
+    "fighter_b_path_to_victory": "Pereira should keep the fight standing, exploit his superior striking volume and 61% accuracy, and use his heavyweight power and reach to land fight\u2011ending blows. Maintaining distance and avoiding Makhachev's grappling will maximize his KO/TKO chances.",
+    "predicted_winner_id": "alex-pereira",
+    "method": "KO/TKO",
+    "confidence": "Medium",
+    "summary": "Despite Makhachev's grappling mastery, Pereira's striking firepower, higher output, and massive weight/size advantage make a knockout the most likely outcome, giving him the edge in this cross\u2011division bout."
+   }
+  },
+  "islam-makhachev|charles-oliveira|v1": {
+   "version": "v1",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "charles-oliveira",
+    "name": "Charles Oliveira",
+    "division": "Lightweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "Elite grappling with dominant top control",
+      "High submission rate (13 of 29 wins)",
+      "Solid defensive striking (61% strike defense)",
+      "Effective fight IQ and positional awareness"
+     ],
+     "weaknesses": [
+      "Low knockout power (only 5 KO/TKO wins)",
+      "Limited striking output (2.27 strikes per minute)",
+      "Potential age-related stamina concerns (34 years)"
+     ],
+     "striking_summary": "Makhachev throws a low volume of strikes at 2.27 per minute but lands them with 58% accuracy. His southpaw stance and developing left hand give him a balanced stand\u2011up game, while his defensive skills keep opponents to 61% strike accuracy. He relies more on positioning than sheer power, reflected in just five KO/TKO victories.",
+     "grappling_summary": "A grappling specialist, he averages 3.22 takedowns per 15 minutes and defends 91% of opponents' attempts. Though his takedown accuracy is modest at 15%, his control and submission ability are evident with 13 submission wins and a sub\u2011average of 0.87 per 15 minutes, showcasing dominant top control.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 70.5,
+       "meaning": "Reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Strikes landed per minute"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Takedown defense percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.87,
+       "meaning": "Average submissions per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "charles-oliveira",
+     "name": "Charles Oliveira",
+     "style": "Grappler",
+     "strengths": [
+      "Elite Brazilian Jiu\u2011Jitsu with 22 submission victories",
+      "High takedown volume at 2.29 per 15 minutes",
+      "Long reach of 74 inches for the lightweight division",
+      "Accurate striker with 56% strike accuracy"
+     ],
+     "weaknesses": [
+      "Susceptible chin leading to KO losses",
+      "Low takedown accuracy of 23%",
+      "Below\u2011average striking defense at 49%"
+     ],
+     "striking_summary": "Oliveira lands 3.23 significant strikes per minute with a solid 56% accuracy, but absorbs 3.05 strikes per minute and defends only 49% of opponents' attacks, exposing a vulnerable chin and defensive gaps.",
+     "grappling_summary": "A submission specialist, he averages 2.59 submissions per 15 minutes and 2.29 takedowns per 15, though his takedown accuracy sits at 23% while defending 55% of opponents' attempts.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 37.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "reach_in",
+       "value": 74.0,
+       "meaning": "Reach advantage in the lightweight division"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 2.59,
+       "meaning": "Submissions per 15 minutes, indicating high finishing rate on the ground"
+      },
+      {
+       "stat": "td_acc_pct",
+       "value": 23.0,
+       "meaning": "Takedown accuracy percentage"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 56.0,
+       "meaning": "Significant strike accuracy"
+      },
+      {
+       "stat": "age",
+       "value": 37.0,
+       "meaning": "Current age, reflecting experience"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "charles-oliveira",
+    "key_factors": [
+     {
+      "factor": "Makhachev\u2019s elite grappling control and 91% takedown defense",
+      "favors": "islam-makhachev",
+      "reasoning": "He neutralizes Oliveira\u2019s takedown attempts, keeps the fight standing or on top where he can dictate position, limiting Oliveira\u2019s submission entries."
+     },
+     {
+      "factor": "Oliveira\u2019s high submission rate (2.59 subs/15\u202fmin) and 22 career submission wins",
+      "favors": "charles-oliveira",
+      "reasoning": "When Oliveira secures a takedown, his BJJ threatens a finish; his submission output far exceeds Makhachev\u2019s, creating constant danger on the ground."
+     },
+     {
+      "factor": "Striking defense vs output",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev lands 58% of strikes while allowing only 39% of opponent strikes (61% defense). Oliveira throws more (3.23\u202fspm) but absorbs 3.05\u202fspm and defends just 49%, exposing him to counter\u2011strikes."
+     },
+     {
+      "factor": "Reach advantage",
+      "favors": "charles-oliveira",
+      "reasoning": "Oliveira\u2019s 74\u2011inch reach gives him a longer jab and better distance control, potentially offsetting Makhachev\u2019s lower volume striking."
+     },
+     {
+      "factor": "Age and stamina considerations",
+      "favors": "islam-makhachev",
+      "reasoning": "At 34, Makhachev is younger than the 37\u2011year\u2011old Oliveira, reducing the risk of late\u2011fight fatigue and supporting a sustained high\u2011control game."
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev uses his superior takedown defense to keep the fight standing, lands efficient low\u2011volume strikes, and imposes top control when he does secure a takedown. His defensive striking limits Oliveira\u2019s output, and his positional awareness forces Oliveira into a defensive posture, leading to a unanimous decision or a late\u2011round submission from dominant control.",
+    "fighter_b_path_to_victory": "Oliveira must close distance, absorb Makhachev\u2019s counters, and secure a takedown despite a 23% accuracy. Once on the ground, his elite BJJ and high submission rate can force a tap, especially if he catches Makhachev in a scramble or transitions from a failed takedown attempt.",
+    "predicted_winner_id": "islam-makhachev",
+    "method": "Decision",
+    "confidence": "High",
+    "summary": "Makhachev\u2019s defensive grappling, superior takedown defense, and efficient striking outweigh Oliveira\u2019s submission threat and reach advantage. While Oliveira\u2019s BJJ is dangerous, Makhachev\u2019s control and ability to limit damage make a decision victory the most likely outcome."
+   }
+  },
+  "islam-makhachev|charles-oliveira|v2": {
+   "version": "v2",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "charles-oliveira",
+    "name": "Charles Oliveira",
+    "division": "Lightweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "High takedown defense (91% of opponent attempts stopped)",
+      "Effective top control and submission game (13 submission wins)",
+      "Accurate striking (58% significant strike accuracy)",
+      "Strong pace with 2.27 significant strikes landed per minute"
+     ],
+     "weaknesses": [
+      "Limited knockout power (only 5 KO/TKO victories)",
+      "Left-hand striking still developing",
+      "Lower striking volume compared to elite strikers"
+     ],
+     "striking_summary": "Makhachev lands 2.27 significant strikes per minute with 58% accuracy while absorbing only 1.42 per minute. He avoids 61% of opponents' strikes, showing solid defense, but his knockout power is modest, reflected in just five KO/TKO wins.",
+     "grappling_summary": "A grappling specialist, he averages 3.22 takedowns per 15 minutes and defends 91% of opponent attempts. His submission rate is 0.87 per 15 minutes, contributing to 13 submission victories, underscoring his positional control and finish ability.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional victories, indicating extensive experience"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Significant strikes landed per minute, reflecting striking activity"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Percentage of opponent takedown attempts he successfully defends"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 58.0,
+       "meaning": "Accuracy of his significant strike attempts"
+      },
+      {
+       "stat": "td_acc_pct",
+       "value": 15.0,
+       "meaning": "Success rate of his takedown attempts"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.87,
+       "meaning": "Average submission attempts per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "charles-oliveira",
+     "name": "Charles Oliveira",
+     "style": "Grappler",
+     "strengths": [
+      "Elite submission artist with 22 career submission wins",
+      "High takedown volume averaging 2.29 per 15 minutes",
+      "Strong ground control and transition skills",
+      "Consistently high submission attempt rate of 2.59 per 15 minutes"
+     ],
+     "weaknesses": [
+      "Porous striking defense with 49% strike avoidance",
+      "Susceptible to knockouts, 5 KO/TKO losses",
+      "Relatively low striking output at 3.23 SLpM"
+     ],
+     "striking_summary": "Oliveira lands 3.23 significant strikes per minute with a 56% accuracy, indicating decent precision but limited volume for a lightweight. He absorbs 3.05 strikes per minute and avoids just under half of opponents' attempts (49% defense), exposing a vulnerability in stand\u2011up exchanges and contributing to his five KO/TKO defeats.",
+     "grappling_summary": "A record\u2011holding submission specialist, Oliveira averages 2.29 takedowns per 15 minutes with a 23% success rate, while defending 55% of opponent attempts. His submission threat is evident with 2.59 attempts per 15 minutes, leading to 22 career submission victories. This grappling dominance compensates for his striking shortcomings.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 37.0,
+       "meaning": "Total professional victories, showcasing extensive experience."
+      },
+      {
+       "stat": "losses",
+       "value": 11.0,
+       "meaning": "Number of defeats, indicating areas for improvement."
+      },
+      {
+       "stat": "slpm",
+       "value": 3.23,
+       "meaning": "Lands 3.23 significant strikes per minute, modest output for a grappler."
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 56.0,
+       "meaning": "Connects on 56% of attempted significant strikes, decent accuracy."
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 2.29,
+       "meaning": "Averages 2.29 takedowns per 15 minutes, reflecting strong grappling pressure."
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 2.59,
+       "meaning": "Attempts 2.59 submissions per 15 minutes, highlighting dangerous ground game."
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 55.0,
+       "meaning": "Stops 55% of opponent takedown attempts, showing solid takedown defense."
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "charles-oliveira",
+    "key_factors": [
+     {
+      "factor": "Weight/size advantage (170\u202flb vs 155\u202flb)",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev enters the fight with a 15\u2011lb size edge, giving him greater strength in clinches and the ability to absorb strikes better, which can offset Oliveira's grappling pressure."
+     },
+     {
+      "factor": "Takedown defense superiority",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev stops 91% of opponent takedown attempts while Oliveira defends only 55%, allowing Makhachev to dictate the fight\u2019s location and keep it standing where he is more effective."
+     },
+     {
+      "factor": "Submission threat level",
+      "favors": "charles-oliveira",
+      "reasoning": "Oliveira averages 2.59 submission attempts per 15\u202fmin and holds 22 career submission wins, far exceeding Makhachev\u2019s 0.87 attempts and 13 wins, making submissions Oliveira\u2019s primary path to victory."
+     },
+     {
+      "factor": "Striking defense and accuracy",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev avoids 61% of incoming strikes and lands at 58% accuracy, whereas Oliveira avoids only 49% and absorbs 3.05 strikes per minute, giving Makhachev a clear edge in stand\u2011up exchanges."
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev will use his elite takedown defense to stay on his feet, land precise strikes at a steady pace, and neutralize Oliveira\u2019s submission attempts with top control, ultimately out\u2011pointing his opponent for a decision win.",
+    "fighter_b_path_to_victory": "Oliveira must close the distance, impose his high\u2011volume takedown game, and transition quickly to submissions, exploiting any lapse in Makhachev\u2019s ground defense to finish the fight before the judges\u2019 scorecards.",
+    "predicted_winner_id": "islam-makhachev",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "While Oliveira boasts a superior submission arsenal, Makhachev\u2019s weight advantage, exceptional takedown defense, and better striking defense give him the tools to control the fight\u2019s pace and avoid dangerous ground exchanges, leading to a likely decision victory for Islam Makhachev."
+   }
+  },
+  "islam-makhachev|charles-oliveira|v3": {
+   "version": "v3",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "charles-oliveira",
+    "name": "Charles Oliveira",
+    "division": "Lightweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "Wrestler",
+     "strengths": [
+      "Elite takedown defense (91% opponent takedown stop rate)",
+      "High submission success with 13 career submissions",
+      "Effective strike defense with 61% opponent strike avoidance"
+     ],
+     "weaknesses": [
+      "Low striking volume (2.27 significant strikes per minute)",
+      "Takedown accuracy below elite at 15%"
+     ],
+     "striking_summary": "Makhachev lands an average of 2.27 significant strikes per minute with a solid 58% accuracy, while absorbing only 1.42 per minute. His defensive skills are evident in a 61% strike defense rate, making him a cautious but efficient striker.",
+     "grappling_summary": "A grappling specialist, he averages 3.22 takedowns per 15 minutes and boasts a league\u2011leading 91% takedown defense. Though his takedown accuracy sits at 15%, his control and submission threat are highlighted by 13 career submission wins and 0.87 submission attempts per 15 minutes.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 70.5,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Opponent takedown attempts stopped"
+      },
+      {
+       "stat": "td_acc_pct",
+       "value": 15.0,
+       "meaning": "Takedown accuracy percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.87,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "charles-oliveira",
+     "name": "Charles Oliveira",
+     "style": "Grappler",
+     "strengths": [
+      "Elite submission specialist with 22 career submission wins",
+      "High submission attempt rate (2.59 per 15 min)",
+      "Effective striking accuracy (56% of significant strikes land)"
+     ],
+     "weaknesses": [
+      "Low striking defense (49% opponent strike avoidance)",
+      "Susceptible to knockout power (5 KO losses)",
+      "Limited takedown accuracy (23% success rate)"
+     ],
+     "striking_summary": "Oliveira lands 3.23 significant strikes per minute with a solid 56% accuracy, but absorbs a similar 3.05 strikes per minute and avoids only 49% of opponents' attempts, indicating a moderate striking output paired with below\u2011average defensive capability.",
+     "grappling_summary": "He averages 2.29 takedowns per 15 minutes but converts only 23% of attempts, while defending 55% of opponent takedowns. His standout attribute is the submission game, with 2.59 attempts per 15 minutes, underpinning his record\u2011setting submission tally.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 37.0,
+       "meaning": "Total professional victories, reflecting extensive experience"
+      },
+      {
+       "stat": "losses",
+       "value": 11.0,
+       "meaning": "Total professional defeats, showing occasional setbacks"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height of 5'10\" provides solid leverage"
+      },
+      {
+       "stat": "reach_in",
+       "value": 74.0,
+       "meaning": "Long 74\u2011inch reach aids striking distance"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 56.0,
+       "meaning": "56% strike accuracy indicates efficient offense"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 2.59,
+       "meaning": "2.59 submission attempts per 15 minutes highlights grappling threat"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "charles-oliveira",
+    "key_factors": [
+     {
+      "factor": "Weight and size advantage",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev fights at 170\u202flb while Oliveira cuts to 155\u202flb, giving Makhachev a 15\u2011lb natural size edge that can affect power, clinch control and grappling exchanges."
+     },
+     {
+      "factor": "Takedown defense vs takedown accuracy",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev stops 91% of opponent takedowns, whereas Oliveira lands only 23% of his attempts, allowing Makhachev to keep the fight standing or dictate position."
+     },
+     {
+      "factor": "Submission threat",
+      "favors": "charles-oliveira",
+      "reasoning": "Oliveira holds the record for most UFC submissions (22) and attempts 2.59 per 15\u202fmin, out\u2011pacing Makhachev\u2019s 0.87 attempts, making him the more dangerous grappler if the fight goes to the ground."
+     },
+     {
+      "factor": "Striking defense vs output",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev avoids 61% of opponent strikes while Oliveira only avoids 49%; despite Oliveira\u2019s higher output (3.23 vs 2.27 spm), Makhachev\u2019s superior defense reduces damage risk."
+     }
+    ],
+    "fighter_a_path_to_victory": "Use his size and elite takedown defense to keep the fight standing, land efficient low\u2011volume strikes, and neutralize Oliveira\u2019s takedowns; if taken down, rely on positional control and look for a ground\u2011and\u2011pound decision or opportunistic submission.",
+    "fighter_b_path_to_victory": "Press the pace with higher strike volume and seek to close distance for takedowns; once on the ground, exploit his high submission rate to force a tap, targeting limbs where Makhachev shows less experience.",
+    "predicted_winner_id": "islam-makhachev",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "Makhachev\u2019s weight advantage and superior takedown defense offset Oliveira\u2019s prolific submission game. While Oliveira can threaten with submissions, Makhachev is likely to control the pace, avoid damage, and win a tactical decision."
+   }
+  },
+  "islam-makhachev|charles-oliveira|v4": {
+   "version": "v4",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "charles-oliveira",
+    "name": "Charles Oliveira",
+    "division": "Lightweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "High takedown defense (91% of opponents\u2019 attempts stopped)",
+      "Effective top control and submission game",
+      "Accurate striking with 58% significant strike accuracy",
+      "Strong defensive striking with 61% strike defense"
+     ],
+     "weaknesses": [
+      "Low striking volume (2.27 significant strikes landed per minute)",
+      "Takedown accuracy is modest at 15% of attempts",
+      "Limited knockout power with only 5 KO/TKO victories"
+     ],
+     "striking_summary": "Makhachev lands 2.27 significant strikes per minute with a solid 58% accuracy, while absorbing just 1.42 strikes per minute. His defensive skills are evident in a 61% strike defense rate, making him a difficult target for opponents despite a relatively low striking output.",
+     "grappling_summary": "A grappling specialist, he averages 3.22 takedowns per 15 minutes and boasts an impressive 91% takedown defense. His submission pressure is steady at 0.87 attempts per 15 minutes, complementing his dominant top control.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional MMA victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional MMA defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 70.5,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 3.22,
+       "meaning": "Takedowns landed per 15 minutes"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Percentage of opponents' takedown attempts defended"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.87,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "charles-oliveira",
+     "name": "Charles Oliveira",
+     "style": "Grappler",
+     "strengths": [
+      "Elite submission specialist with 22 submission wins",
+      "High takedown volume averaging 2.29 per 15 minutes",
+      "Veteran experience with 48 professional fights"
+     ],
+     "weaknesses": [
+      "Striking defense below average (49% opponent strike avoidance)",
+      "Susceptible chin, multiple KO losses",
+      "Lower striking output (3.23 SLpM) compared to peers"
+     ],
+     "striking_summary": "Oliveira lands about 3.23 significant strikes per minute with a 56% accuracy, while absorbing 3.05 strikes per minute. His defensive strike avoidance sits at 49%, indicating room for improvement in striking defense.",
+     "grappling_summary": "He averages 2.29 takedowns per 15 minutes with a 23% success rate and defends 55% of opponents' takedown attempts. Submission attempts are high at 2.59 per 15 minutes, underscoring his dangerous ground game.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 37.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 11.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 74.0,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 3.23,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 2.59,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "charles-oliveira",
+    "key_factors": [
+     {
+      "factor": "Oliveira's higher submission attempt rate",
+      "favors": "charles-oliveira",
+      "reasoning": "Oliveira attempts 2.59 submissions per 15 minutes, more than three times Makhachev's 0.87, giving him far more opportunities to finish the fight on the ground.",
+      "evidence": [
+       {
+        "fighter_id": "charles-oliveira",
+        "stat": "sub_avg_per15",
+        "value": 2.59
+       },
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "sub_avg_per15",
+        "value": 0.87
+       }
+      ]
+     },
+     {
+      "factor": "Makhachev's superior takedown volume",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev lands an average of 3.22 takedowns per 15 minutes, a rate that can dictate the pace and keep Oliveira on the defensive.",
+      "evidence": [
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "td_avg_per15",
+        "value": 3.22
+       }
+      ]
+     },
+     {
+      "factor": "Oliveira's greater striking output",
+      "favors": "charles-oliveira",
+      "reasoning": "Oliveira lands 3.23 significant strikes per minute versus Makhachev's 2.27, providing more striking pressure and scoring opportunities.",
+      "evidence": [
+       {
+        "fighter_id": "charles-oliveira",
+        "stat": "slpm",
+        "value": 3.23
+       },
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "slpm",
+        "value": 2.27
+       }
+      ]
+     },
+     {
+      "factor": "Oliveira's reach advantage",
+      "favors": "charles-oliveira",
+      "reasoning": "Oliveira's 74\u2011inch reach exceeds Makhachev's 70.5\u2011inch reach, allowing him to strike from a safer distance and control range.",
+      "evidence": [
+       {
+        "fighter_id": "charles-oliveira",
+        "stat": "reach_in",
+        "value": 74.0
+       },
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "reach_in",
+        "value": 70.5
+       }
+      ]
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev should impose his superior takedown rate and defensive grappling, control Oliveira on the ground, and look for a submission or win by decision through positional dominance.",
+    "fighter_b_path_to_victory": "Oliveira must use his reach and higher striking volume to keep distance, avoid Makhachev's takedowns, and capitalize on his prolific submission attempts when the fight goes to the mat.",
+    "predicted_winner_id": "islam-makhachev",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "While Oliveira boasts higher striking output, reach, and submission attempts, Makhachev's dominant takedown frequency and control at welterweight give him the edge, especially given the size advantage. A decision win for Makhachev is the most likely outcome."
+   }
+  },
+  "islam-makhachev|ilia-topuria|v1": {
+   "version": "v1",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "ilia-topuria",
+    "name": "Ilia Topuria",
+    "division": "Lightweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "Elite grappling control",
+      "High submission success rate",
+      "Consistent top position dominance",
+      "Effective defensive striking"
+     ],
+     "weaknesses": [
+      "Low knockout power",
+      "Modest striking volume"
+     ],
+     "striking_summary": "Makhachev throws few strikes per minute (2.27 SLpM) but lands them with solid accuracy (58%). His striking defense is respectable at 61%, limiting opponent damage. The left\u2011hand is still developing, keeping his knockout threat limited.",
+     "grappling_summary": "A grappling specialist with 3.22 takedowns per 15 minutes and a 15% TD accuracy, he compensates with an elite 91% takedown defense. Submission attempts average 0.87 per 15 minutes, reflecting his combat sambo roots and threat on the ground.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 70.5,
+       "meaning": "Standing reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Strikes landed per minute"
+      },
+      {
+       "stat": "td_acc_pct",
+       "value": 15.0,
+       "meaning": "Takedown accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Takedown defense percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.87,
+       "meaning": "Average submissions attempted per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "ilia-topuria",
+     "name": "Ilia Topuria",
+     "style": "All-rounder",
+     "strengths": [
+      "Powerful knockout ability with 7 KO/TKO victories",
+      "High submission proficiency evident in 8 submission wins",
+      "Excellent takedown defense at 95% success rate",
+      "Consistent striking output averaging 4.82 significant strikes per minute"
+     ],
+     "weaknesses": [
+      "Takedown accuracy is modest at 24%",
+      "Reach of 69 inches is average for the lightweight division"
+     ],
+     "striking_summary": "Topuria operates as a pressure boxer, delivering a high volume of strikes at 4.82 SLPM with a solid 50% accuracy. His orthodox stance and heavy hands enable him to finish fights, while a 62% strike defense helps mitigate opponent offense, making him a dangerous stand\u2011up threat throughout the bout.",
+     "grappling_summary": "Beyond his striking, Topuria showcases a strong grappling base, averaging 1.73 takedowns per 15 minutes and defending 95% of opponent attempts. Though his takedown accuracy sits at 24%, he compensates with an effective submission game, averaging 0.86 submissions per 15 minutes and securing 8 wins via the ground.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 17.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 67.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 69.0,
+       "meaning": "Reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.82,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 50.0,
+       "meaning": "Strike accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 95.0,
+       "meaning": "Takedown defense percentage"
+      },
+      {
+       "stat": "age",
+       "value": 29.0,
+       "meaning": "Age in years"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "ilia-topuria",
+    "key_factors": [
+     {
+      "factor": "Grappling superiority",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev averages 3.22 takedowns per 15 minutes with 91% takedown defense and a high submission rate, making him far more effective on the ground than Topuria, whose grappling is secondary."
+     },
+     {
+      "factor": "Striking power and volume",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria lands 4.82 significant strikes per minute with 7 KO/TKO victories, double Makhachev's output, giving him a clear advantage in stand\u2011up exchanges."
+     },
+     {
+      "factor": "Takedown defense",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria's 95% takedown defense slightly exceeds Makhachev's 91%, allowing him to stay on his feet and exploit his striking advantage."
+     },
+     {
+      "factor": "Experience and fight IQ",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev has 29 professional wins and a longer track record against elite competition, providing superior ringcraft and adaptability."
+     },
+     {
+      "factor": "Physical dimensions",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev is taller (70\u202fin) with a longer reach (70.5\u202fin) compared to Topuria's 67\u202fin height and 69\u202fin reach, aiding his grappling entries and striking range."
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev will look to close distance, use his superior clinch and takedown defense to initiate grappling, secure takedowns despite Topuria's defense, control top position and work for submissions or ground\u2011and\u2011pound, neutralizing Topuria's striking power and aiming for a decision or tap.",
+    "fighter_b_path_to_victory": "Topuria will apply relentless pressure, fire high\u2011volume punches to exploit his knockout power, keep the fight standing using his 95% takedown defense, and look for a finish with a single powerful strike or opportunistic submission if a takedown opportunity arises.",
+    "predicted_winner_id": "islam-makhachev",
+    "method": "Decision",
+    "confidence": "High",
+    "summary": "Makhachev\u2019s elite grappling and greater experience give him the edge over Topuria\u2019s striking firepower; by imposing his ground game he can neutralize the knockout threat and earn a win, likely by decision."
+   }
+  },
+  "islam-makhachev|ilia-topuria|v2": {
+   "version": "v2",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "ilia-topuria",
+    "name": "Ilia Topuria",
+    "division": "Lightweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "Wrestler",
+     "strengths": [
+      "Elite takedown defense (91% of opponent attempts stopped)",
+      "Prolific submission threat with 13 career subs",
+      "High striking accuracy at 58%",
+      "Consistent top control and positional dominance"
+     ],
+     "weaknesses": [
+      "Modest knockout power with only 5 KOs",
+      "Low takedown accuracy at 15% of attempts"
+     ],
+     "striking_summary": "Makhachev lands 2.27 significant strikes per minute with 58% accuracy while absorbing only 1.42 per minute and defending 61% of opponents' strikes, reflecting efficient, low\u2011volume striking that complements his grappling.",
+     "grappling_summary": "He averages 3.22 takedowns per 15 minutes and defends 91% of opponent attempts, though his takedown accuracy is 15%. Submission attempts sit at 0.87 per 15 minutes, underscoring a strong ground game.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 58.0,
+       "meaning": "Percentage of significant strike attempts that connect"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Opponent takedown attempts stopped"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.87,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "ilia-topuria",
+     "name": "Ilia Topuria",
+     "style": "All-rounder",
+     "strengths": [
+      "Powerful striking with 7 KO/TKO victories",
+      "High takedown defense (95% opponent TD stop rate)",
+      "Balanced finishing ability across striking and submissions"
+     ],
+     "weaknesses": [
+      "Takedown accuracy is modest at 24%",
+      "Absorbs 3.97 significant strikes per minute"
+     ],
+     "striking_summary": "Topuria lands 4.82 significant strikes per minute with a 50% accuracy, while defending 62% of opponents' attempts, showcasing a pressure\u2011boxing style that combines volume and power.",
+     "grappling_summary": "He averages 1.73 takedowns per 15 minutes and defends 95% of opponent attempts, though his takedown accuracy sits at 24%; he also attempts 0.86 submissions per 15 minutes, reflecting a well\u2011rounded ground game.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 17.0,
+       "meaning": "Total professional victories, indicating extensive experience and success."
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Only single defeat, underscoring a dominant career."
+      },
+      {
+       "stat": "slpm",
+       "value": 4.82,
+       "meaning": "Significant strikes landed per minute, reflecting high offensive output."
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 50.0,
+       "meaning": "Percentage of attempted significant strikes that connect, showing solid accuracy."
+      },
+      {
+       "stat": "str_def_pct",
+       "value": 62.0,
+       "meaning": "Portion of opponent's significant strikes avoided, indicating effective defense."
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 95.0,
+       "meaning": "Rate at which opponent takedown attempts are stopped, highlighting strong takedown defense."
+      },
+      {
+       "stat": "td_acc_pct",
+       "value": 24.0,
+       "meaning": "Success rate of his own takedown attempts, a modest but effective rate."
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.86,
+       "meaning": "Average submission attempts per 15 minutes, showing threat on the ground."
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "ilia-topuria",
+    "key_factors": [
+     {
+      "factor": "Weight and size advantage",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev fights at 170\u202flb while Topuria is a natural 155\u202flb. The 15\u2011lb difference translates to greater strength, clinch control and resistance to Topuria\u2019s power shots, often outweighing modest skill gaps."
+     },
+     {
+      "factor": "Grappling dominance",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev\u2019s 91% takedown defense, 3.22 TDs/15\u202fmin and 0.87 submission attempts per 15\u202fmin show a superior ground game. Topuria\u2019s takedown accuracy is only 24% and he averages 1.73 TDs/15\u202fmin, making it hard for him to impose his own game plan."
+     },
+     {
+      "factor": "Striking efficiency vs volume",
+      "favors": "islam-makhachev",
+      "reasoning": "Topuria lands 4.82\u202fspm at 50% accuracy but absorbs 3.97\u202fspm, whereas Makhachev lands 2.27\u202fspm at 58% accuracy while absorbing only 1.42\u202fspm. Makhachev\u2019s higher defensive efficiency limits Topuria\u2019s damage output despite lower volume."
+     },
+     {
+      "factor": "Finishing power",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria has 7 KO/TKO wins indicating greater knockout power than Makhachev\u2019s 5 KOs, giving him a chance to end the fight early if he lands cleanly."
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev will close distance, use his superior clinch and takedown defense to neutralize Topuria\u2019s pressure, secure takedowns or control against the cage, and grind out a decision while avoiding heavy exchanges.",
+    "fighter_b_path_to_victory": "Topuria must maintain high striking volume, exploit his power advantage, and keep the fight standing, looking for a knockout or a late\u2011round submission as Makhachev\u2019s output wanes.",
+    "predicted_winner_id": "islam-makhachev",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "Despite Topuria\u2019s striking power and knockout threat, Makhachev\u2019s 15\u2011lb size advantage, elite grappling, and superior defensive striking give him the edge. The fight is likely to be controlled on the ground and end with a decision in Makhachev\u2019s favor."
+   }
+  },
+  "islam-makhachev|ilia-topuria|v3": {
+   "version": "v3",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "ilia-topuria",
+    "name": "Ilia Topuria",
+    "division": "Lightweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "Elite grappling and takedown defense",
+      "High top control and positional dominance",
+      "Accurate striking with 58% connect rate"
+     ],
+     "weaknesses": [
+      "Limited knockout power",
+      "Striking volume still developing"
+     ],
+     "striking_summary": "Makhachev lands 2.27 significant strikes per minute with a 58% accuracy while absorbing only 1.42 strikes per minute and defending 61% of opponents' attempts, showing efficient and defensive striking.",
+     "grappling_summary": "He averages 3.22 takedowns per 15 minutes, though only 15% of attempts succeed, his defensive skill shines with a 91% takedown defense and 0.87 submission attempts per 15 minutes, reflecting top\u2011control mastery.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional MMA victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional MMA defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 70.5,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "age",
+       "value": 34.0,
+       "meaning": "Age in years"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Percentage of opponent takedown attempts defended"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 58.0,
+       "meaning": "Significant strike accuracy percentage"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "ilia-topuria",
+     "name": "Ilia Topuria",
+     "style": "All-rounder",
+     "strengths": [
+      "High striking accuracy (50% of attempts land)",
+      "Strong takedown defense (95% of opponent attempts stopped)",
+      "Effective submission threat (0.86 attempts per 15\u202fmin)",
+      "Powerful knockout capability (7 KOs)"
+     ],
+     "weaknesses": [
+      "Takedown accuracy is modest at 24%",
+      "Absorbs 3.97 significant strikes per minute"
+     ],
+     "striking_summary": "Topuria lands 4.82 significant strikes per minute with a 50% accuracy while absorbing 3.97 per minute and defends 62% of opponent strikes, showcasing a balanced striking game that combines volume and efficiency.",
+     "grappling_summary": "He averages 1.73 takedowns per 15 minutes, defends 95% of opponent attempts, and attempts 0.86 submissions per 15 minutes, reflecting a well\u2011rounded grappling skill set.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 17.0,
+       "meaning": "Total professional MMA victories"
+      },
+      {
+       "stat": "height_in",
+       "value": 67.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.82,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 95.0,
+       "meaning": "Opponent takedown defense percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.86,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "ilia-topuria",
+    "key_factors": [
+     {
+      "factor": "Weight and size advantage",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev fights at 170\u202flb while Topuria cuts to 155\u202flb. The extra 15\u202flb and 3\u2011inch height/reach edge give Makhachev better leverage in clinches and on the ground, often neutralising a lighter opponent's striking."
+     },
+     {
+      "factor": "Grappling dominance",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev averages 3.22 takedowns per 15\u202fmin with 91% defense and excels in positional control. Topuria\u2019s takedown accuracy is only 24%, making it hard for him to dictate where the fight takes place."
+     },
+     {
+      "factor": "Striking volume and knockout power",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria lands 4.82 sig\u202fstrikes/min at 50% accuracy and has 7 career KOs, while Makhachev lands only 2.27 sig\u202fstrikes/min with limited knockout power. If Topuria can keep the fight standing, he can outpoint or finish."
+     },
+     {
+      "factor": "Defensive striking efficiency",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev absorbs only 1.42 strikes/min and defends 61% of attacks, whereas Topuria absorbs 3.97 strikes/min. This suggests Makhachev can weather Topuria\u2019s pressure and stay safe while working for takedowns."
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev should close the distance, use his superior takedown defense to avoid being taken down, then secure a takedown of his own. From top control he can grind out rounds with high positional dominance and low damage intake, forcing a decision win or a late submission.",
+    "fighter_b_path_to_victory": "Topuria must maintain distance, exploit his higher striking volume and knockout power, and avoid the clinch. By landing crisp combinations and using footwork, he can outstrike Makhachev and aim for a KO/TKO before the grappler can impose his game plan.",
+    "predicted_winner_id": "islam-makhachev",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "While Topuria boasts superior striking volume and knockout potential, Makhachev\u2019s 15\u2011lb size advantage and elite grappling give him the tools to control the fight\u2019s tempo. By imposing his ground game and limiting damage with efficient defense, Makhachev is favored to win a decision."
+   }
+  },
+  "islam-makhachev|ilia-topuria|v4": {
+   "version": "v4",
+   "fighter_a": {
+    "id": "islam-makhachev",
+    "name": "Islam Makhachev",
+    "division": "Welterweight"
+   },
+   "fighter_b": {
+    "id": "ilia-topuria",
+    "name": "Ilia Topuria",
+    "division": "Lightweight"
+   },
+   "cross_division": true,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "islam-makhachev",
+     "name": "Islam Makhachev",
+     "style": "All-rounder",
+     "strengths": [
+      "High takedown accuracy",
+      "Strong submission game",
+      "Effective striking defense",
+      "Excellent cardio"
+     ],
+     "weaknesses": [
+      "Limited knockout power",
+      "Relatively low striking volume"
+     ],
+     "striking_summary": "Makhachev lands 2.27 significant strikes per minute with 58% accuracy while absorbing only 1.42 per minute and defends 61% of opponents' attempts, reflecting efficient, controlled striking.",
+     "grappling_summary": "He averages 3.22 takedowns per 15 minutes, though only 15% of attempts succeed; his defensive takedown rate is 91%, and he attempts 0.87 submissions per 15 minutes, showcasing top control and a persistent submission threat.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 29.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 70.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 70.5,
+       "meaning": "Reach in inches"
+      },
+      {
+       "stat": "age",
+       "value": 34.0,
+       "meaning": "Age in years"
+      },
+      {
+       "stat": "slpm",
+       "value": 2.27,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 3.22,
+       "meaning": "Takedowns landed per 15 minutes"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 91.0,
+       "meaning": "Opponent takedown defense percentage"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "ilia-topuria",
+     "name": "Ilia Topuria",
+     "style": "All-rounder",
+     "strengths": [
+      "High striking accuracy at 50% of attempts",
+      "Excellent takedown defense stopping 95% of opponent attempts",
+      "Balanced finishing ability with 7 KOs and 8 submissions"
+     ],
+     "weaknesses": [
+      "Relatively low takedown accuracy of 24%",
+      "Modest striking volume at 4.82 SLPM"
+     ],
+     "striking_summary": "Topuria lands 4.82 significant strikes per minute with a solid 50% accuracy while absorbing only 3.97 strikes per minute. He defends 62% of opponents' attacks, showcasing effective head movement and footwork.",
+     "grappling_summary": "He averages 1.73 takedowns per 15 minutes with a 24% success rate, but compensates with a 95% takedown defense. Submission attempts sit at 0.86 per 15 minutes, reflecting a well-rounded grappling game.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 17.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 67.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 69.0,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "age",
+       "value": 29.0,
+       "meaning": "Age in years"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.82,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 50.0,
+       "meaning": "Significant strike accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 95.0,
+       "meaning": "Takedown defense percentage"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "islam-makhachev",
+    "fighter_b_id": "ilia-topuria",
+    "key_factors": [
+     {
+      "factor": "Physical size advantage",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev is taller (70 in) and has a longer reach (70.5 in) than Topuria (67 in height, 69 in reach), giving him leverage in clinch and striking range.",
+      "evidence": [
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "height_in",
+        "value": 70.0
+       },
+       {
+        "fighter_id": "ilia-topuria",
+        "stat": "height_in",
+        "value": 67.0
+       },
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "reach_in",
+        "value": 70.5
+       },
+       {
+        "fighter_id": "ilia-topuria",
+        "stat": "reach_in",
+        "value": 69.0
+       }
+      ]
+     },
+     {
+      "factor": "Grappling control (takedown average)",
+      "favors": "islam-makhachev",
+      "reasoning": "Makhachev averages 3.22 takedowns per 15 minutes, markedly higher than Topuria's grappling output, indicating superior takedown ability.",
+      "evidence": [
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "td_avg_per15",
+        "value": 3.22
+       }
+      ]
+     },
+     {
+      "factor": "Striking output",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria lands 4.82 significant strikes per minute, nearly double Makhachev's 2.27, providing a clear striking advantage.",
+      "evidence": [
+       {
+        "fighter_id": "ilia-topuria",
+        "stat": "slpm",
+        "value": 4.82
+       },
+       {
+        "fighter_id": "islam-makhachev",
+        "stat": "slpm",
+        "value": 2.27
+       }
+      ]
+     }
+    ],
+    "fighter_a_path_to_victory": "Makhachev can leverage his height and reach advantage, impose his superior grappling by securing takedowns at a higher rate, and control the fight on the ground to seek a submission or decision win.",
+    "fighter_b_path_to_victory": "Topuria should use his higher striking volume and accuracy to outpoint Makhachev, maintain distance to avoid the taller opponent\u2019s clinch, and rely on his elite takedown defense to keep the fight standing where he can dominate.",
+    "predicted_winner_id": "ilia-topuria",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "While Makhachev enjoys a size advantage and higher takedown frequency, Topuria\u2019s superior striking output and defensive grappling give him the edge, leading to a likely decision win for Topuria."
+   }
+  },
+  "ilia-topuria|max-holloway|v1": {
+   "version": "v1",
+   "fighter_a": {
+    "id": "ilia-topuria",
+    "name": "Ilia Topuria",
+    "division": "Lightweight"
+   },
+   "fighter_b": {
+    "id": "max-holloway",
+    "name": "Max Holloway",
+    "division": "Lightweight"
+   },
+   "cross_division": false,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "ilia-topuria",
+     "name": "Ilia Topuria",
+     "style": "All-rounder",
+     "strengths": [
+      "Heavy hands with 7 KO/TKO victories",
+      "High submission count with 8 wins",
+      "Strong defensive grappling (95% TD defense)",
+      "Consistent striking volume (4.82 SLpM)"
+     ],
+     "weaknesses": [
+      "TD accuracy is modest at 24%",
+      "Reach of 69 inches is average for lightweight",
+      "One KO loss suggests susceptibility to power strikers"
+     ],
+     "striking_summary": "Topuria throws a high volume of strikes, averaging 4.82 significant strikes per minute with a respectable 50% accuracy. He lands 3.97 significant strikes absorbed per minute while defending 62% of opponent attacks, showcasing solid defensive skills for a pressure boxer.",
+     "grappling_summary": "On the ground, Topuria averages 1.73 takedowns per 15 minutes and boasts an elite 95% takedown defense. His submission rate of 0.86 per 15 minutes reflects a well-rounded grappling game that complements his striking prowess.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 17.0,
+       "meaning": "Total professional victories, indicating experience and success"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Only single defeat, showing high win rate"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.82,
+       "meaning": "Significant strikes landed per minute, reflecting striking activity"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 50.0,
+       "meaning": "Percentage of landed significant strikes, indicating efficiency"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 1.73,
+       "meaning": "Average takedowns per 15 minutes, showing grappling threat"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 95.0,
+       "meaning": "Takedown defense rate, highlighting defensive grappling"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.86,
+       "meaning": "Average submissions per 15 minutes, underscoring finishing ability on the ground"
+      },
+      {
+       "stat": "age",
+       "value": 29.0,
+       "meaning": "Age, indicating physical prime"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "max-holloway",
+     "name": "Max Holloway",
+     "style": "Striker",
+     "strengths": [
+      "High-volume striking",
+      "Durable chin",
+      "Effective forward pressure",
+      "Strong cardio"
+     ],
+     "weaknesses": [
+      "Limited takedown offense",
+      "Lower grappling output"
+     ],
+     "striking_summary": "Holloway lands an average of 6.92 significant strikes per minute with a 48% accuracy, while delivering 4.6 strike attempts per minute. His defensive strike percentage sits at 59%, reflecting solid head movement and guard. This high-output style, combined with a durable chin, makes him a relentless pressure fighter.",
+     "grappling_summary": "Grappling is not a primary focus; he averages only 0.22 takedowns per 15 minutes with a 27% success rate, though he defends 81% of opponents' attempts. Submission attempts are minimal at 0.28 per 15 minutes, underscoring his striker\u2011centric approach.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 28.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 9.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 6.92,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 48.0,
+       "meaning": "Significant strike accuracy percentage"
+      },
+      {
+       "stat": "sapm",
+       "value": 4.6,
+       "meaning": "Significant strike attempts per minute"
+      },
+      {
+       "stat": "str_def_pct",
+       "value": 59.0,
+       "meaning": "Significant strike defense percentage"
+      },
+      {
+       "stat": "td_acc_pct",
+       "value": 27.0,
+       "meaning": "Takedown accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 81.0,
+       "meaning": "Takedown defense percentage"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "ilia-topuria",
+    "fighter_b_id": "max-holloway",
+    "key_factors": [
+     {
+      "factor": "Striking volume",
+      "favors": "max-holloway",
+      "reasoning": "Holloway lands 6.92 significant strikes per minute versus Topuria's 4.82, giving him a clear advantage in output and the ability to overwhelm with volume."
+     },
+     {
+      "factor": "Striking defense",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria defends approximately 62% of opponent strikes, slightly higher than Holloway's 59%, indicating better defensive head movement and guard."
+     },
+     {
+      "factor": "Grappling threat",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria averages 1.73 takedowns and 0.86 submissions per 15 minutes with 95% takedown defense, while Holloway has only 0.22 takedowns, 27% accuracy, and minimal submission attempts."
+     },
+     {
+      "factor": "Experience and durability",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria has a 17\u20111 record and is 29 years old (prime), whereas Holloway carries 9 losses and shows signs of age; Topuria's single KO loss does not outweigh his overall durability and win rate."
+     }
+    ],
+    "fighter_a_path_to_victory": "Topuria should close the distance, use his superior takedown defense to stay standing, then employ his grappling to secure takedowns or threaten submissions, forcing Holloway to fight on the ground where Topuria can control and win rounds or finish via submission.",
+    "fighter_b_path_to_victory": "Holloway must maintain high\u2011volume striking, leverage his cardio to outpace Topuria, avoid the grappler's clinch, and look for a knockout or technical knockout with his relentless pressure and durable chin.",
+    "predicted_winner_id": "ilia-topuria",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "While Holloway outstrikes Topuria in sheer volume, Topuria's superior grappling, defensive skills, and prime physical condition give him the edge. The fight is likely to go the distance, with Topuria winning a decision by neutralizing Holloway's striking and imposing his all\u2011round game."
+   }
+  },
+  "ilia-topuria|max-holloway|v2": {
+   "version": "v2",
+   "fighter_a": {
+    "id": "ilia-topuria",
+    "name": "Ilia Topuria",
+    "division": "Lightweight"
+   },
+   "fighter_b": {
+    "id": "max-holloway",
+    "name": "Max Holloway",
+    "division": "Lightweight"
+   },
+   "cross_division": false,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "ilia-topuria",
+     "name": "Ilia Topuria",
+     "style": "All-rounder",
+     "strengths": [
+      "High striking accuracy (50% of attempts land)",
+      "Strong takedown defense (95% of opponent attempts stopped)",
+      "Effective grappling with 1.73 takedowns per 15 minutes",
+      "Balanced finishing ability: 7 KOs/TKOs and 8 submissions",
+      "Solid strike defense (avoids 62% of opponent strikes)"
+     ],
+     "weaknesses": [
+      "Low takedown accuracy (24% success rate)",
+      "Relatively high strike absorption (3.97 strikes absorbed per minute)"
+     ],
+     "striking_summary": "Topuria fights as a pressure boxer, delivering 4.82 significant strikes per minute with a 50% connect rate while absorbing only 3.97 per minute. His 62% strike\u2011defense shows he evades the majority of opponents\u2019 attacks, making his heavy hands and forward tempo especially dangerous.",
+     "grappling_summary": "On the ground he averages 1.73 takedowns per 15 minutes, though only 24% of attempts succeed, his defensive grappling shines with a 95% takedown\u2011defence rate. He also attempts 0.86 submissions per 15 minutes, complementing his striking\u2011heavy style with a genuine threat in both phases.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 17.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.82,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 50.0,
+       "meaning": "Percentage of significant strike attempts that connect"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 95.0,
+       "meaning": "Percentage of opponent takedown attempts prevented"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.86,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "max-holloway",
+     "name": "Max Holloway",
+     "style": "Striker",
+     "strengths": [
+      "High-volume striking (6.92 SLPM)",
+      "Durable chin (only 1 KO loss)",
+      "Strong strike defense (59% opponent strikes avoided)",
+      "Excellent takedown defense (81% opponent takedowns defended)"
+     ],
+     "weaknesses": [
+      "Low takedown offense (0.22 TDs per 15\u202fmin)",
+      "Modest strike accuracy (48%)",
+      "Limited submission threat (0.28 attempts per 15\u202fmin)"
+     ],
+     "striking_summary": "Holloway overwhelms opponents with a relentless pace, averaging 6.92 significant strikes per minute. While his strike accuracy sits at 48%, the sheer volume compensates, and his durability is evident in just one KO loss. He also avoids 59% of opponents' significant strikes, making his offense and defense a potent combination.",
+     "grappling_summary": "Grappling is not a primary focus; he lands only 0.22 takedowns per 15 minutes and attempts 0.28 submissions in the same span. However, his defensive grappling is elite, stopping 81% of opponent takedown attempts, allowing him to keep fights standing where his striking excels.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 28.0,
+       "meaning": "Professional victories in MMA"
+      },
+      {
+       "stat": "losses",
+       "value": 9.0,
+       "meaning": "Professional defeats in MMA"
+      },
+      {
+       "stat": "slpm",
+       "value": 6.92,
+       "meaning": "Significant strikes landed per minute, indicating high output"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 48.0,
+       "meaning": "Percentage of significant strike attempts that connect"
+      },
+      {
+       "stat": "str_def_pct",
+       "value": 59.0,
+       "meaning": "Percentage of opponent's significant strikes avoided"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 81.0,
+       "meaning": "Opponent takedown attempts stopped"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 0.22,
+       "meaning": "Average takedowns landed per 15 minutes"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.28,
+       "meaning": "Average submission attempts per 15 minutes"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "ilia-topuria",
+    "fighter_b_id": "max-holloway",
+    "key_factors": [
+     {
+      "factor": "Striking volume vs accuracy",
+      "favors": "even",
+      "reasoning": "Holloway lands more strikes per minute (6.92 vs 4.82) but Topuria lands a higher percentage (50% vs 48%) and defends better (62% vs 59%). The trade\u2011off makes this factor roughly balanced."
+     },
+     {
+      "factor": "Takedown defense",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria stops 95% of opponent takedown attempts, far above Holloway's 81%, allowing him to keep the fight standing where his power is most effective."
+     },
+     {
+      "factor": "Grappling threat",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria averages 1.73 takedowns and 0.86 submission attempts per 15\u202fmin, whereas Holloway manages only 0.22 takedowns and 0.28 submissions, giving Topuria a clear edge in the ground game."
+     },
+     {
+      "factor": "Record and loss profile",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria is 17\u20111 with only one loss, while Holloway is 28\u20119 with nine defeats, indicating Topuria's higher win\u2011rate and fewer vulnerabilities."
+     }
+    ],
+    "fighter_a_path_to_victory": "Topuria will pressure Holloway with accurate, high\u2011impact boxing, exploit his superior takedown defense to stay upright, and mix in timely takedowns to disrupt rhythm, aiming to land a fight\u2011ending strike.",
+    "fighter_b_path_to_victory": "Holloway must out\u2011volume Topuria, use his cardio to maintain a relentless pace, avoid heavy counters with movement, and rely on his durable chin to survive long enough for a decision win.",
+    "predicted_winner_id": "ilia-topuria",
+    "method": "KO/TKO",
+    "confidence": "High",
+    "summary": "Topuria's blend of power, accuracy, elite takedown defense and a more dominant record give him the edge over Holloway's volume\u2011based style. The fight is likely to end by Topuria's knockout or technical knockout."
+   }
+  },
+  "ilia-topuria|max-holloway|v3": {
+   "version": "v3",
+   "fighter_a": {
+    "id": "ilia-topuria",
+    "name": "Ilia Topuria",
+    "division": "Lightweight"
+   },
+   "fighter_b": {
+    "id": "max-holloway",
+    "name": "Max Holloway",
+    "division": "Lightweight"
+   },
+   "cross_division": false,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "ilia-topuria",
+     "name": "Ilia Topuria",
+     "style": "All-rounder",
+     "strengths": [
+      "Powerful striking with solid accuracy",
+      "Strong takedown defense (95% success in stopping opponents)",
+      "Balanced finishing ability in both striking and grappling"
+     ],
+     "weaknesses": [
+      "Low takedown accuracy (24% of attempts land)",
+      "Absorbs a fair amount of strikes per minute (3.97 SAPM)"
+     ],
+     "striking_summary": "Topuria lands 4.82 significant strikes per minute with a 50% accuracy while absorbing 3.97 per minute, and avoids 62% of opponents' attempts, showcasing a high\u2011output, efficient striking game.",
+     "grappling_summary": "He averages 1.73 takedowns per 15 minutes, defends 95% of opponent attempts, and attempts 0.86 submissions per 15 minutes, reflecting a well\u2011rounded grappling skill set.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 17.0,
+       "meaning": "Total professional MMA victories"
+      },
+      {
+       "stat": "losses",
+       "value": 1.0,
+       "meaning": "Total professional MMA defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 67.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 69.0,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.82,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_acc_pct",
+       "value": 24.0,
+       "meaning": "Takedown accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 95.0,
+       "meaning": "Opponent takedown defense percentage"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "max-holloway",
+     "name": "Max Holloway",
+     "style": "Striker",
+     "strengths": [
+      "High-volume striking",
+      "Durable chin and strong strike defense",
+      "Effective distance management"
+     ],
+     "weaknesses": [
+      "Limited takedown offense"
+     ],
+     "striking_summary": "Max Holloway overwhelms opponents with a relentless pace, landing an average of 6.92 significant strikes per minute at a 48% accuracy while absorbing only 4.6 per minute and evading 59% of opponents' attacks.",
+     "grappling_summary": "Holloway\u2019s grappling is primarily defensive; he lands just 0.22 takedowns per 15 minutes, succeeds on 27% of attempts, and defends 81% of opponent takedowns, while attempting only 0.28 submissions per 15 minutes.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 28.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 9.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 71.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 69.0,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "age",
+       "value": 34.0,
+       "meaning": "Age in years"
+      },
+      {
+       "stat": "slpm",
+       "value": 6.92,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 48.0,
+       "meaning": "Significant strike accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 81.0,
+       "meaning": "Opponent takedown defense percentage"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "ilia-topuria",
+    "fighter_b_id": "max-holloway",
+    "key_factors": [
+     {
+      "factor": "Striking volume vs efficiency",
+      "favors": "max-holloway",
+      "reasoning": "Holloway lands 6.92 significant strikes per minute at 48% accuracy, outpacing Topuria's 4.82 spm, giving him a volume advantage that can overwhelm if Topuria cannot counter effectively."
+     },
+     {
+      "factor": "Takedown defense",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria defends 95% of opponent takedown attempts, far above Holloway's 81%, making it difficult for Holloway to implement a grappling game."
+     },
+     {
+      "factor": "Grappling offense and submission threat",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria attempts 0.86 submissions per 15 minutes and has a more active grappling game, while Holloway attempts only 0.28, giving Topuria an edge if the fight goes to the ground."
+     },
+     {
+      "factor": "Age and durability",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria is younger and has a powerful striking style, whereas Holloway, at 34, shows slightly higher strike absorption (4.6 per minute) and may tire against sustained pressure."
+     }
+    ],
+    "fighter_a_path_to_victory": "Topuria should rely on his elite takedown defense to keep the fight standing, use his higher strike accuracy and power to counter\u2011strike, mix in occasional takedowns and submission attempts to keep Holloway guessing, and aim to outpoint or finish in later rounds.",
+    "fighter_b_path_to_victory": "Holloway must impose his relentless striking volume, maintain distance, use his cardio to outpace Topuria, avoid prolonged grappling exchanges, and look for a cumulative damage TKO or win a decision by out\u2011striking.",
+    "predicted_winner_id": "ilia-topuria",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "While Holloway\u2019s striking volume is superior, Topuria\u2019s superior takedown defense, higher accuracy, and more diverse grappling give him the edge. The fight is likely to go the distance with Topuria edging the rounds, leading to a decision victory."
+   }
+  },
+  "ilia-topuria|max-holloway|v4": {
+   "version": "v4",
+   "fighter_a": {
+    "id": "ilia-topuria",
+    "name": "Ilia Topuria",
+    "division": "Lightweight"
+   },
+   "fighter_b": {
+    "id": "max-holloway",
+    "name": "Max Holloway",
+    "division": "Lightweight"
+   },
+   "cross_division": false,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "ilia-topuria",
+     "name": "Ilia Topuria",
+     "style": "All-rounder",
+     "strengths": [
+      "High strike accuracy",
+      "Strong takedown defense",
+      "Effective grappling and submissions",
+      "Powerful knockout ability"
+     ],
+     "weaknesses": [
+      "Low takedown accuracy",
+      "Susceptible to high strike volume"
+     ],
+     "striking_summary": "Topuria lands 4.82 significant strikes per minute with a 50% connect rate while absorbing 3.97 per minute. He avoids 62% of opponents' strikes, showcasing solid defense and efficient offense.",
+     "grappling_summary": "He averages 1.73 takedowns per 15 minutes, defends 95% of opponents' attempts, and attempts 0.86 submissions per 15 minutes, reflecting a well\u2011rounded grappling game.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 17.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "height_in",
+       "value": 67.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 69.0,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.82,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 1.73,
+       "meaning": "Takedowns landed per 15 minutes"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 95.0,
+       "meaning": "Percentage of opponents' takedown attempts defended"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.86,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "max-holloway",
+     "name": "Max Holloway",
+     "style": "Striker",
+     "strengths": [
+      "High-volume striking",
+      "Exceptional cardio and durability",
+      "Accurate distance management"
+     ],
+     "weaknesses": [
+      "Limited takedown offense",
+      "Low submission threat"
+     ],
+     "striking_summary": "Holloway lands 6.92 significant strikes per minute with a 48% accuracy while absorbing only 4.6 strikes per minute. His defense avoids 59% of opponents' attacks, making him a relentless pressure fighter who can outpace most opponents.",
+     "grappling_summary": "Takedown output is modest at 0.22 per 15 minutes with a 27% success rate, but he defends takedowns well, stopping 81% of attempts. Submission attempts are rare, averaging 0.28 per 15 minutes.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 28.0,
+       "meaning": "Professional MMA victories"
+      },
+      {
+       "stat": "losses",
+       "value": 9.0,
+       "meaning": "Professional MMA defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 6.92,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 48.0,
+       "meaning": "Significant strike accuracy percentage"
+      },
+      {
+       "stat": "str_def_pct",
+       "value": 59.0,
+       "meaning": "Significant strike defense percentage"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 0.22,
+       "meaning": "Takedowns landed per 15 minutes"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 81.0,
+       "meaning": "Opponent takedown defense percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.28,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "ilia-topuria",
+    "fighter_b_id": "max-holloway",
+    "key_factors": [
+     {
+      "factor": "Higher striking output and volume",
+      "favors": "max-holloway",
+      "reasoning": "Holloway lands 6.92 significant strikes per minute, nearly 2 more than Topuria's 4.82, allowing him to control the pace and accumulate points.",
+      "evidence": [
+       {
+        "fighter_id": "max-holloway",
+        "stat": "slpm",
+        "value": 6.92
+       },
+       {
+        "fighter_id": "ilia-topuria",
+        "stat": "slpm",
+        "value": 4.82
+       }
+      ]
+     },
+     {
+      "factor": "Superior takedown defense",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria defends 95% of opponent takedown attempts, compared to Holloway's 81%, reducing the risk of being taken down and limiting ground control.",
+      "evidence": [
+       {
+        "fighter_id": "ilia-topuria",
+        "stat": "td_def_pct",
+        "value": 95.0
+       },
+       {
+        "fighter_id": "max-holloway",
+        "stat": "td_def_pct",
+        "value": 81.0
+       }
+      ]
+     },
+     {
+      "factor": "More effective grappling and submission threat",
+      "favors": "ilia-topuria",
+      "reasoning": "Topuria averages 1.73 takedowns per 15 minutes versus Holloway's 0.22, giving him a clear advantage in securing ground control and potential submissions.",
+      "evidence": [
+       {
+        "fighter_id": "ilia-topuria",
+        "stat": "td_avg_per15",
+        "value": 1.73
+       },
+       {
+        "fighter_id": "max-holloway",
+        "stat": "td_avg_per15",
+        "value": 0.22
+       }
+      ]
+     },
+     {
+      "factor": "Greater professional experience",
+      "favors": "max-holloway",
+      "reasoning": "Holloway has 28 professional wins compared to Topuria's 17, indicating more fight experience and adaptability in high\u2011level competition.",
+      "evidence": [
+       {
+        "fighter_id": "max-holloway",
+        "stat": "wins",
+        "value": 28.0
+       },
+       {
+        "fighter_id": "ilia-topuria",
+        "stat": "wins",
+        "value": 17.0
+       }
+      ]
+     }
+    ],
+    "fighter_a_path_to_victory": "Ilia should leverage his elite takedown defense and superior grappling, using his high takedown rate and submission attempts to neutralize Holloway's striking volume and seek a ground\u2011based decision or submission.",
+    "fighter_b_path_to_victory": "Max should impose relentless high\u2011volume striking, using his cardio to maintain pressure, outpoint Topuria and avoid the grappler's takedown attempts, aiming for a decision win.",
+    "predicted_winner_id": "max-holloway",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "While Topuria boasts better takedown defense and grappling, Holloway's significantly higher striking output, greater experience, and cardio give him the edge, likely leading to a decision victory."
+   }
+  },
+  "merab-dvalishvili|sean-omalley|v1": {
+   "version": "v1",
+   "fighter_a": {
+    "id": "merab-dvalishvili",
+    "name": "Merab Dvalishvili",
+    "division": "Bantamweight"
+   },
+   "fighter_b": {
+    "id": "sean-omalley",
+    "name": "Sean O'Malley",
+    "division": "Bantamweight"
+   },
+   "cross_division": false,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "merab-dvalishvili",
+     "name": "Merab Dvalishvili",
+     "style": "Wrestler",
+     "strengths": [
+      "Relentless takedown pressure",
+      "Exceptional cardio and pace",
+      "High volume grappling",
+      "Effective control on the ground"
+     ],
+     "weaknesses": [
+      "Low striking output",
+      "Limited knockout power",
+      "Low takedown accuracy"
+     ],
+     "striking_summary": "Dvalishvili throws few strikes, averaging 4.48 per minute, but lands 41% of them and defends 53% of incoming shots. His game relies on pressure rather than knockout power, making his striking a tool to set up grappling rather than a primary weapon.",
+     "grappling_summary": "A true volume chain\u2011wrestler, he attempts 5.74 takedowns per 15 minutes and defends 76% of opponents' attempts. While his takedown accuracy is modest at 4%, his relentless pace and cardio wear opponents down, and he rarely seeks submissions, focusing on control.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 21.0,
+       "meaning": "Impressive win total for a bantamweight"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 5.74,
+       "meaning": "High takedown attempts per 15 minutes"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 76.0,
+       "meaning": "Strong takedown defense"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.48,
+       "meaning": "Low strike volume per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 41.0,
+       "meaning": "Moderate striking accuracy"
+      },
+      {
+       "stat": "age",
+       "value": 35.0,
+       "meaning": "Veteran experience"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "sean-omalley",
+     "name": "Sean O'Malley",
+     "style": "Striker",
+     "strengths": [
+      "Long reach and precise jab",
+      "High striking accuracy (60%)",
+      "Excellent distance management",
+      "High knockout rate (13 KOs)"
+     ],
+     "weaknesses": [
+      "Weak takedown defense under pressure",
+      "Low grappling activity (0.23 TDs/15)"
+     ],
+     "striking_summary": "O'Malley lands 5.98 significant strikes per minute with 60% accuracy while defending 60% of opponents' attacks. His 13 knockouts out of 20 wins reflect his power, and his switch stance and long jab allow him to control range.",
+     "grappling_summary": "His grappling is limited, averaging only 0.23 takedowns per 15 minutes and a 43% takedown accuracy, though he defends 61% of attempts. Submission attempts are equally low at 0.23 per 15 minutes.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 20.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 3.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 71.0,
+       "meaning": "Height in inches, giving him a 5'11\" frame"
+      },
+      {
+       "stat": "reach_in",
+       "value": 72.0,
+       "meaning": "Reach advantage for striking"
+      },
+      {
+       "stat": "slpm",
+       "value": 5.98,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 61.0,
+       "meaning": "Percentage of opponent takedown attempts defended"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "merab-dvalishvili",
+    "fighter_b_id": "sean-omalley",
+    "key_factors": [
+     {
+      "factor": "Striking power and accuracy",
+      "favors": "sean-omalley",
+      "reasoning": "O'Malley lands 5.98 significant strikes per minute at 60% accuracy and has 13 knockouts, while Dvalishvili averages only 4.48 strikes per minute at 41% accuracy and lacks knockout power."
+     },
+     {
+      "factor": "Takedown volume and defense",
+      "favors": "merab-dvalishvili",
+      "reasoning": "Dvalishvili attempts 5.74 takedowns per 15 minutes and defends 76% of opponent attempts, whereas O'Malley averages only 0.23 takedowns and defends 61%, giving Dvalishvili a clear grappling edge if he can close distance."
+     },
+     {
+      "factor": "Cardio and pace",
+      "favors": "merab-dvalishvili",
+      "reasoning": "Dvalishvili is known for relentless pressure and superior cardio, allowing him to maintain a high work rate that can wear down opponents in later rounds."
+     },
+     {
+      "factor": "Reach and distance management",
+      "favors": "sean-omalley",
+      "reasoning": "O'Malley's 72\u2011inch reach and precise jab let him control range, making it difficult for Dvalishvili to initiate takedowns without risking significant strikes."
+     }
+    ],
+    "fighter_a_path_to_victory": "Dvalishvili must close the distance early, use relentless pressure to force O'Malley into the clinch, secure takedowns despite modest accuracy, maintain top control, and grind out a decision as O'Malley's striking output wanes.",
+    "fighter_b_path_to_victory": "O'Malley should exploit his reach advantage, land his high\u2011accuracy jab and power shots to keep Dvalishvili at range, avoid prolonged grappling, and aim for a knockout or technical knockout before Dvalishvili can impose his pressure.",
+    "predicted_winner_id": "sean-omalley",
+    "method": "KO/TKO",
+    "confidence": "Medium",
+    "summary": "While Dvalishvili brings superior grappling volume and cardio, O'Malley's striking power, accuracy, and reach give him the tools to dictate range and seek a finish. Given O'Malley's ability to defend takedowns and land knockouts, he is favored to win by KO/TKO, though Dvalishvili could force a decision if he imposes his pressure."
+   }
+  },
+  "merab-dvalishvili|sean-omalley|v2": {
+   "version": "v2",
+   "fighter_a": {
+    "id": "merab-dvalishvili",
+    "name": "Merab Dvalishvili",
+    "division": "Bantamweight"
+   },
+   "fighter_b": {
+    "id": "sean-omalley",
+    "name": "Sean O'Malley",
+    "division": "Bantamweight"
+   },
+   "cross_division": false,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "merab-dvalishvili",
+     "name": "Merab Dvalishvili",
+     "style": "Wrestler",
+     "strengths": [
+      "Relentless takedown pressure",
+      "Exceptional cardio sustaining high pace",
+      "Strong takedown defense",
+      "Consistent decision victories"
+     ],
+     "weaknesses": [
+      "Limited knockout power",
+      "Low striking accuracy",
+      "Minimal submission threat"
+     ],
+     "striking_summary": "Dvalishvili lands about 4.5 significant strikes per minute with a 41% accuracy while absorbing just under 3 per minute and defends 53% of opponents' attempts, reflecting a volume\u2011based but not high\u2011impact striking game.",
+     "grappling_summary": "He averages 5.74 takedowns per 15 minutes, though only 4% of attempts succeed, his defensive grappling shines with a 76% takedown defense rate and modest 0.32 submission attempts per 15 minutes.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 21.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 6.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.48,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 5.74,
+       "meaning": "Average takedowns landed per 15 minutes"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 76.0,
+       "meaning": "Percentage of opponent takedown attempts defended"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 41.0,
+       "meaning": "Strike accuracy percentage"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "sean-omalley",
+     "name": "Sean O'Malley",
+     "style": "Striker",
+     "strengths": [
+      "Long reach and jab",
+      "High striking accuracy",
+      "Effective distance management",
+      "Strong KO power"
+     ],
+     "weaknesses": [
+      "Takedown defense vulnerable under pressure",
+      "Limited grappling output"
+     ],
+     "striking_summary": "O'Malley lands 5.98 significant strikes per minute with a 60% accuracy while absorbing only 3.4 strikes per minute and defending 60% of opponents' attacks, showcasing elite stand\u2011up efficiency and power.",
+     "grappling_summary": "He averages 0.23 takedowns and 0.23 submission attempts per 15 minutes, lands 43% of his takedown attempts, and successfully defends 61% of opponent takedowns, indicating modest grappling activity but solid defensive awareness.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 20.0,
+       "meaning": "Professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 3.0,
+       "meaning": "Professional defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 5.98,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 60.0,
+       "meaning": "Strike accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 61.0,
+       "meaning": "Opponent takedown attempts stopped percentage"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.23,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "merab-dvalishvili",
+    "fighter_b_id": "sean-omalley",
+    "key_factors": [
+     {
+      "factor": "Striking accuracy and volume",
+      "favors": "sean-omalley",
+      "reasoning": "O'Malley lands 5.98 sig strikes per minute at 60% accuracy, compared to Dvalishvili's 4.48 at 41%, giving O'Malley a clear edge in stand\u2011up exchanges and the ability to finish fights with strikes."
+     },
+     {
+      "factor": "Takedown defense",
+      "favors": "merab-dvalishvili",
+      "reasoning": "Dvalishvili defends 76% of opponent takedown attempts, whereas O'Malley defends only 61%, allowing Dvalishvili to more reliably keep the fight on the ground when he initiates."
+     },
+     {
+      "factor": "Grappling output",
+      "favors": "merab-dvalishvili",
+      "reasoning": "Dvalishvili averages 5.74 takedowns per 15 minutes versus O'Malley's 0.23, providing a significant advantage in controlling the fight's location and scoring points."
+     },
+     {
+      "factor": "Knockout power",
+      "favors": "sean-omalley",
+      "reasoning": "O'Malley's reputation for KO power and higher strike accuracy translate to greater fight\u2011ending potential, while Dvalishvili lacks knockout power."
+     },
+     {
+      "factor": "Cardio and pace",
+      "favors": "merab-dvalishvili",
+      "reasoning": "Dvalishvili's exceptional cardio allows him to sustain a high pace throughout five rounds, potentially outlasting O'Malley in later rounds if the fight goes the distance."
+     }
+    ],
+    "fighter_a_path_to_victory": "Dvalishvili should impose relentless pressure, close the distance, and utilize his superior takedown rate and defense to bring the fight to the mat, where he can control O'Malley, rack up points, and secure a decision victory.",
+    "fighter_b_path_to_victory": "O'Malley must maintain distance with his long reach and jab, exploit his higher striking accuracy and knockout power, and avoid Dvalishvili's takedown attempts, aiming to finish the bout by KO/TKO before the grappler can impose his game plan.",
+    "predicted_winner_id": "sean-omalley",
+    "method": "KO/TKO",
+    "confidence": "Medium",
+    "summary": "While Dvalishvili excels in grappling volume and cardio, O'Malley's superior striking accuracy, higher output, and knockout power give him the edge in a stand\u2011up battle. If O'Malley can keep the fight standing and avoid takedowns, a KO/TKO is likely; otherwise Dvalishvili could force a decision with his relentless pressure. Overall, the analysis favors Sean O'Malley by medium confidence."
+   }
+  },
+  "merab-dvalishvili|sean-omalley|v3": {
+   "version": "v3",
+   "fighter_a": {
+    "id": "merab-dvalishvili",
+    "name": "Merab Dvalishvili",
+    "division": "Bantamweight"
+   },
+   "fighter_b": {
+    "id": "sean-omalley",
+    "name": "Sean O'Malley",
+    "division": "Bantamweight"
+   },
+   "cross_division": false,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "merab-dvalishvili",
+     "name": "Merab Dvalishvili",
+     "style": "Wrestler",
+     "strengths": [
+      "Relentless takedown pressure",
+      "Exceptional cardio and pace",
+      "Strong takedown defense"
+     ],
+     "weaknesses": [
+      "Low takedown accuracy",
+      "Limited knockout power"
+     ],
+     "striking_summary": "Dvalishvili lands about 4.5 significant strikes per minute with a 41% connect rate, while absorbing just under 3 per minute and defending roughly half of opponents\u2019 attempts.",
+     "grappling_summary": "He overwhelms opponents with volume, averaging 5.7 takedowns per 15 minutes and stopping 76% of opponent attempts, though his takedown accuracy sits at only 4% and he seeks few submissions.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 21.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 6.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.48,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 5.74,
+       "meaning": "Average takedowns landed per 15 minutes"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 76.0,
+       "meaning": "Percentage of opponent takedown attempts defended"
+      },
+      {
+       "stat": "sub_avg_per15",
+       "value": 0.32,
+       "meaning": "Submission attempts per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "sean-omalley",
+     "name": "Sean O'Malley",
+     "style": "Striker",
+     "strengths": [
+      "Excellent distance management and jab control",
+      "High striking accuracy (60% of attempts land)",
+      "Powerful knockout capability (13 KO/TKO wins)",
+      "Long reach (72 inches) for a bantamweight"
+     ],
+     "weaknesses": [
+      "Weak takedown defense under pressure",
+      "Limited grappling output (0.23 TDs per 15 min)"
+     ],
+     "striking_summary": "Sean O'Malley lands an impressive 5.98 significant strikes per minute with a 60% accuracy rate, while absorbing only 3.4 strikes per minute and defending 60% of opponents' attempts. His long jab and distance control make him a dangerous counter\u2011striker, and his knockout power is evident in 13 of his 20 victories.",
+     "grappling_summary": "O'Malley's grappling is modest, averaging just 0.23 takedowns and 0.23 submission attempts per 15 minutes. He lands 43% of his takedown attempts but allows opponents to succeed on 39% (61% defense). This reflects a clear weakness in takedown defense under pressure.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 20.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "losses",
+       "value": 3.0,
+       "meaning": "Total professional defeats"
+      },
+      {
+       "stat": "height_in",
+       "value": 71.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 72.0,
+       "meaning": "Arm reach in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 5.98,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 60.0,
+       "meaning": "Significant strike accuracy percentage"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 61.0,
+       "meaning": "Opponent takedown defense percentage"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "merab-dvalishvili",
+    "fighter_b_id": "sean-omalley",
+    "key_factors": [
+     {
+      "factor": "Takedown pressure vs weak takedown defense",
+      "favors": "merab-dvalishvili",
+      "reasoning": "Merab averages 5.7 takedowns per 15 minutes and defends 76% of opponent attempts, while Sean admits to weak takedown defense under pressure. This gives Merab a clear advantage in dictating where the fight takes place."
+     },
+     {
+      "factor": "Knockout power vs limited KO ability",
+      "favors": "sean-omalley",
+      "reasoning": "Sean boasts 13 KO/TKO wins and a 60% striking accuracy, whereas Merab has limited knockout power and lands only 4.5 sig\u2011strikes per minute. If Sean can keep the fight standing, his power is decisive."
+     },
+     {
+      "factor": "Striking volume and accuracy",
+      "favors": "sean-omalley",
+      "reasoning": "Sean lands 5.98 sig\u2011strikes per minute at 60% accuracy, outpacing Merab's 4.48 sig\u2011strikes per minute and lower accuracy, giving Sean the edge in stand\u2011up exchanges."
+     },
+     {
+      "factor": "Cardio and pace endurance",
+      "favors": "merab-dvalishvili",
+      "reasoning": "Merab\u2019s exceptional cardio allows him to maintain a relentless pace for all five rounds, while Sean\u2019s output may wane if forced into a grinding grappling battle."
+     }
+    ],
+    "fighter_a_path_to_victory": "Merab will close distance, impose his high\u2011volume takedown game, control Sean on the ground, and use his superior cardio to out\u2011last any striking flurries, securing a decision win.",
+    "fighter_b_path_to_victory": "Sean will use his reach, jab, and superior striking accuracy to keep Merab at bay, look for a clean counter\u2011strike to finish the fight by KO/TKO, and avoid prolonged grappling exchanges.",
+    "predicted_winner_id": "merab-dvalishvili",
+    "method": "Decision",
+    "confidence": "High",
+    "summary": "Merab\u2019s relentless takedown pressure and elite cardio give him the tools to neutralize Sean\u2019s striking advantage, likely leading to a ground\u2011dominant decision victory for the wrestler."
+   }
+  },
+  "merab-dvalishvili|sean-omalley|v4": {
+   "version": "v4",
+   "fighter_a": {
+    "id": "merab-dvalishvili",
+    "name": "Merab Dvalishvili",
+    "division": "Bantamweight"
+   },
+   "fighter_b": {
+    "id": "sean-omalley",
+    "name": "Sean O'Malley",
+    "division": "Bantamweight"
+   },
+   "cross_division": false,
+   "profiles": {
+    "fighter_a": {
+     "fighter_id": "merab-dvalishvili",
+     "name": "Merab Dvalishvili",
+     "style": "Wrestler",
+     "strengths": [
+      "Relentless takedown pressure",
+      "Exceptional cardio and pace",
+      "High takedown defense"
+     ],
+     "weaknesses": [
+      "Low striking accuracy",
+      "Limited knockout power"
+     ],
+     "striking_summary": "Dvalishvili lands about 4.5 significant strikes per minute with a 41% accuracy, indicating a volume\u2011based approach rather than knockout power. He absorbs roughly 3 strikes per minute and avoids 53% of opponents' attempts, showing solid defensive fundamentals despite modest offensive output.",
+     "grappling_summary": "The hallmark of Dvalishvili's game is his relentless grappling: he averages 5.74 takedowns per 15 minutes and stops 76% of opponents' attempts. His takedown accuracy is low at 4%, reflecting a strategy of sheer volume, while submission attempts are rare at 0.32 per 15 minutes.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 21.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "age",
+       "value": 35.0,
+       "meaning": "Current age in years"
+      },
+      {
+       "stat": "height_in",
+       "value": 66.0,
+       "meaning": "Height measured in inches"
+      },
+      {
+       "stat": "reach_in",
+       "value": 68.0,
+       "meaning": "Arm reach measured in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 4.48,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_avg_per15",
+       "value": 5.74,
+       "meaning": "Takedowns landed per 15 minutes"
+      }
+     ]
+    },
+    "fighter_b": {
+     "fighter_id": "sean-omalley",
+     "name": "Sean O'Malley",
+     "style": "Striker",
+     "strengths": [
+      "Excellent distance management and jab control",
+      "High striking accuracy (60% of attempts land)",
+      "Powerful knockout ability with 13 KO/TKO wins"
+     ],
+     "weaknesses": [
+      "Weak takedown defense under pressure"
+     ],
+     "striking_summary": "Sean O'Malley lands 5.98 significant strikes per minute with a 60% accuracy while absorbing only 3.4 strikes per minute. He also defends 60% of opponents' attempts, showcasing solid defensive striking and a dangerous knockout threat.",
+     "grappling_summary": "O'Malley's grappling is limited, averaging 0.23 takedowns and submissions per 15 minutes. His takedown accuracy sits at 43% but he stops 61% of opponents' attempts, indicating decent defensive grappling despite low offensive output.",
+     "key_stats": [
+      {
+       "stat": "wins",
+       "value": 20.0,
+       "meaning": "Total professional victories"
+      },
+      {
+       "stat": "height_in",
+       "value": 71.0,
+       "meaning": "Height in inches"
+      },
+      {
+       "stat": "slpm",
+       "value": 5.98,
+       "meaning": "Significant strikes landed per minute"
+      },
+      {
+       "stat": "td_def_pct",
+       "value": 61.0,
+       "meaning": "Percentage of opponents' takedown attempts defended"
+      },
+      {
+       "stat": "str_acc_pct",
+       "value": 60.0,
+       "meaning": "Significant strike accuracy percentage"
+      }
+     ]
+    }
+   },
+   "analysis": {
+    "fighter_a_id": "merab-dvalishvili",
+    "fighter_b_id": "sean-omalley",
+    "key_factors": [
+     {
+      "factor": "Grappling dominance via high takedown volume",
+      "favors": "merab-dvalishvili",
+      "reasoning": "Merab averages 5.74 takedowns per 15 minutes, overwhelming Sean's negligible takedown offense and allowing control of the fight pace.",
+      "evidence": [
+       {
+        "fighter_id": "merab-dvalishvili",
+        "stat": "td_avg_per15",
+        "value": 5.74
+       },
+       {
+        "fighter_id": "sean-omalley",
+        "stat": "td_def_pct",
+        "value": 61.0
+       }
+      ]
+     },
+     {
+      "factor": "Striking accuracy and output favor Sean",
+      "favors": "sean-omalley",
+      "reasoning": "Sean lands 5.98 significant strikes per minute at 60% accuracy, outpacing Merab's 4.48 per minute and giving him a clear advantage in stand\u2011up exchanges.",
+      "evidence": [
+       {
+        "fighter_id": "sean-omalley",
+        "stat": "str_acc_pct",
+        "value": 60.0
+       },
+       {
+        "fighter_id": "sean-omalley",
+        "stat": "slpm",
+        "value": 5.98
+       },
+       {
+        "fighter_id": "merab-dvalishvili",
+        "stat": "slpm",
+        "value": 4.48
+       }
+      ]
+     },
+     {
+      "factor": "Physical size advantage favors Sean",
+      "favors": "sean-omalley",
+      "reasoning": "At 71 inches tall, Sean is five inches taller than Merab, providing a reach and leverage edge that can aid his striking game.",
+      "evidence": [
+       {
+        "fighter_id": "sean-omalley",
+        "stat": "height_in",
+        "value": 71.0
+       },
+       {
+        "fighter_id": "merab-dvalishvili",
+        "stat": "height_in",
+        "value": 66.0
+       }
+      ]
+     }
+    ],
+    "fighter_a_path_to_victory": "Merab will press with relentless takedown pressure, using his cardio to maintain a high pace, control position, and win by decision through sustained grappling dominance.",
+    "fighter_b_path_to_victory": "Sean will keep the fight standing, exploiting his superior striking accuracy and knockout power to land decisive blows and seek a KO/TKO before Merab can impose his grappling game.",
+    "predicted_winner_id": "merab-dvalishvili",
+    "method": "Decision",
+    "confidence": "Medium",
+    "summary": "Merab's superior grappling volume and defensive durability give him the edge in a bantamweight clash, though Sean's striking accuracy and size pose a threat. The analysis predicts Merab will control the bout on the ground and secure a decision victory."
+   }
+  }
+ }
+}

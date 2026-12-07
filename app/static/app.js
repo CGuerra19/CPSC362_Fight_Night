@@ -189,6 +189,10 @@ function renderResults(data) {
   verdict.append(el("p", "method", `by ${a.method} · ${a.confidence} confidence`));
   results.append(verdict);
 
+  if (data.demo) {
+    results.append(el("p", "cross-note", `Saved demo result (pipeline ${data.version}). Add an API key for a live analysis.`));
+  }
+
   if (data.cross_division) {
     results.append(el("p", "cross-note",
       `Cross-division matchup: ${data.fighter_a.name} fights at ${data.fighter_a.division}, ` +
@@ -270,6 +274,33 @@ fetch("/api/health")
     }
   })
   .catch(() => {});
+
+
+// ---- Demo mode: one-click matchups that work without a key ---------------------------
+
+fetch("/api/demo")
+  .then((resp) => resp.json())
+  .then((demo) => {
+    if (!demo.demo || !demo.pairs.length) return;
+    const box = document.getElementById("demo-pairs");
+    for (const pair of demo.pairs) {
+      const btn = el("button", "demo-pair", `${pair.fighter_a.name} vs ${pair.fighter_b.name}`);
+      btn.type = "button";
+      btn.addEventListener("click", () => {
+        pick(fighterA, pair.fighter_a);
+        pick(fighterB, pair.fighter_b);
+        hideError();
+      });
+      box.append(btn);
+    }
+    document.getElementById("demo-box").hidden = false;
+  })
+  .catch(() => {});
+
+function pick(input, fighter) {
+  input.value = fighter.name;
+  input.dataset.id = fighter.id;
+}
 
 
 // ---- Small helpers ------------------------------------------------------------------

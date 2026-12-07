@@ -43,6 +43,7 @@ _MESSAGES = {
     "config": "The analyzer isn't set up to reach its AI model right now.",
     "auth": "The AI service rejected the API key.",
     "rate_limit": "The AI service is busy. Please wait a minute and try again.",
+    "quota": "This API key has used up its daily AI allowance. Try again tomorrow, or use a different key.",
     "unavailable": "The AI service isn't responding right now. Please try again shortly.",
     "bad_request": "The AI service couldn't process this request.",
 }
