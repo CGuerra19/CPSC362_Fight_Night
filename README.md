@@ -8,8 +8,8 @@ fight, each fighter's path to victory, and a predicted winner.
 
 Behind the page is a two-stage AI pipeline. The project built four versions
 of that pipeline (v1 to v4) and an evaluation harness that measures whether
-each version actually improved. The results are in
-[eval/results/summary.md](eval/results/summary.md).
+each version actually improved. The write-up is in
+[eval/REPORT.md](eval/REPORT.md).
 
 ## Quick start (about 5 minutes)
 
@@ -99,7 +99,8 @@ can be tied to a single cause.
 | v3 | + Groq strict schema mode, + temperature 0 |
 | v4 | + every key factor must cite the stats it rests on |
 
-The web app runs the version named by `PIPELINE_VERSION` in `.env`.
+The web app runs the version named by `PIPELINE_VERSION` in `.env`. The
+default is **v3**, which scored best in the evaluation.
 
 ## Tests
 
@@ -122,6 +123,12 @@ versions and scores every result three ways:
 | Fact coverage | Are the quoted stats correct, and are the important ones there? | Code compares every cited number with `fighters.json` |
 | Forbidden claims | Does it say things the data rules out (wrong style, edge given to the wrong fighter, "undefeated" for someone with losses)? | Code, rules per test case |
 | Judge | Is it grounded, well reasoned, and clear? (1-5 each) | A second AI model (Qwen) that never sees which version wrote it |
+
+**Result:** v3 scored best (judge 4.93 out of 5, no forbidden claims, every
+reply right on the first try). v2's weight-class information stopped the
+model from ignoring huge size gaps, and v4's evidence rule made the
+reasoning worse, not better. Full write-up: [eval/REPORT.md](eval/REPORT.md);
+score tables: [eval/results/summary.md](eval/results/summary.md).
 
 Who would really win a fight is deliberately **not** scored. That measures
 luck, not the quality of the analysis.
