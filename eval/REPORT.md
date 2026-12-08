@@ -70,22 +70,33 @@ Full per-case table, including every predicted winner:
 1. **No version was best at everything, and the differences are small.**
    With 10 cases and one run each, a gap of 0.1 in "expected stats cited"
    is about one stat. The clearest results are the ones backed by a visible
-   change in the analyses themselves (points 2 and 4).
+   change in the analyses themselves (points 2, 3, and 5).
 
-2. **v2's division information fixed the biggest v1 mistake: ignoring
-   size.** v1 never sees weight classes, and it shows. In tc10 (a
-   heavyweight against a bantamweight, a gap of more than 100 pounds), v1's
-   summary doesn't mention size at all. In tc01 it picked Makhachev, a
-   welterweight, over the much larger heavyweight Pereira. From v2 on, every
-   version leads with the size gap in both cases. The judge's reasoning
-   score rose from 4.1 (v1) to 4.6 (v2).
+2. **v2's division information made the size gap count.** v1 never sees
+   weight classes. In tc10 (a heavyweight against a bantamweight, a gap of
+   more than 100 pounds), none of v1's four key factors is size: they are
+   striking, takedown defense, wrestling volume, and cardio, and
+   "heavyweight" appears only as a label in its summary. In tc01, v1 did
+   list Pereira's height and reach advantage, but with no idea he competes
+   three divisions higher, it still picked Makhachev, with high confidence.
+   From v2 on, every version makes the size gap central in both cases. The
+   judge's reasoning score rose from 4.1 (v1) to 4.6 (v2).
 
-3. **v3 scored best overall.** It had the highest judge score (4.93) and
+3. **v2's stat explanations fixed the defense-stat misread.** The mistake
+   that motivated v2, reading a striking *defense* percentage as the
+   opponent's accuracy, appeared 3 times in v1's output (tc01, tc08, tc09).
+   For example, Makhachev's 61% striking defense became "61% opponent
+   accuracy." It never appeared in v2, v3, or v4. The forbidden-claim check
+   missed all three because it only reads the stat descriptions in
+   key_stats; they were found by searching the full output text afterwards
+   (see Limitations).
+
+4. **v3 scored best overall.** It had the highest judge score (4.93) and
    reasoning score (4.9), no forbidden claims, and every reply in the right
    shape on the first try. Strict schema mode and temperature 0 made it the
    most reliable version, at the cost of about 10 seconds per matchup.
 
-4. **v4's evidence rule did not improve the analysis.** Requiring every key
+5. **v4's evidence rule did not improve the analysis.** Requiring every key
    factor to cite stats brought "expected stats cited" back up (0.767), but
    the judge's reasoning score fell to 4.0, the lowest of all four. The
    judge's comments show why: forced to attach a number to every factor,
@@ -97,13 +108,13 @@ Full per-case table, including every predicted winner:
    the only one that needed re-asks (3 of 10 runs), because its larger
    schema is harder to fill correctly.
 
-5. **v1 cited the most expected stats.** v1's profiles quote more stats
+6. **v1 cited the most expected stats.** v1's profiles quote more stats
    than v2's and v3's (13.6 per matchup against 13.0 and 12.5), and the
    explanations added in v2 seem to have traded some numbers for words.
    Since the judge rated v1's reasoning lowest, quoting more stats did not
    mean using them better.
 
-6. **Stat accuracy was 1.0 in every run of every version.** The model never
+7. **Stat accuracy was 1.0 in every run of every version.** The model never
    quoted a wrong number, so this check could not tell the versions apart.
    The errors that remained were about *which* stat supports *which* point,
    which only the judge could see.
@@ -124,6 +135,11 @@ extra rule cost speed and reliability without improving the reasoning.
   credited to Makhachev, and the rule fired on the word "volume." But
   Makhachev really is the more accurate striker and absorbs far fewer
   strikes, so the analysis was right and the rule was too blunt.
+- **The forbidden-claim check only reads part of the output.** Its
+  defense-misread rule checks the one-line meaning given for each key stat,
+  not the strengths, weaknesses, or key-factor text, so it scored v1 as
+  clean while v1 made that exact mistake 3 times elsewhere. A rule that
+  scans every text field would have caught them.
 - **The judge is also an AI.** It can be wrong, and it's a smaller model than
   the one it grades. One of its own comments (tc07, v4) misreads which
   fighter has the better takedown defense. It's used for things code can't
@@ -142,7 +158,7 @@ extra rule cost speed and reliability without improving the reasoning.
 
 The pipeline improved from v1 to v3, and the improvement shows up where it
 was aimed. Explaining the stats and giving the model each fighter's division
-(v2) stopped it from ignoring huge size gaps. Strict schema mode and
+(v2) ended the defense-stat misreads and made huge size gaps count. Strict schema mode and
 temperature 0 (v3) made it the most reliable and the best reasoned, with a
 judge score of 4.93 out of 5. The last change, forcing every factor to cite
 evidence (v4), made the output look better supported but reason worse, so

@@ -49,9 +49,10 @@ def complete(system, user, *, provider=None, api_key=None, model=None, temperatu
     if provider == "groq":
         return _groq(system, user, api_key, model, temperature, schema, timeout)
     if provider == "demo":
-        # Demo mode serves saved answers from the response cache, which
-        # doesn't exist yet. Until then there is nothing to serve.
-        raise LLMError("Demo mode has no saved answers yet. Set LLM_PROVIDER=groq and a GROQ_API_KEY.", "config")
+        # Demo mode never calls the AI: the endpoint serves saved results
+        # from app/data/demo_cache.py before it gets here. Reaching this
+        # means something asked for a live call with no provider set up.
+        raise LLMError("Live analysis needs LLM_PROVIDER=groq and a GROQ_API_KEY.", "config")
     raise LLMError(f"Unknown LLM provider '{provider}'", "config")
 
 

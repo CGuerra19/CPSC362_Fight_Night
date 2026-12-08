@@ -75,7 +75,7 @@ def cmd_add(data, args):
         "division": _ask("Division (e.g. Lightweight, Women's Flyweight)"),
         "ranking": _parse_value(_ask("Ranking (e.g. 3, Champion)", optional=True) or "null"),
         # A new entry starts unverified until its stats are checked
-        # against ufcstats.com.
+        # against ufc.com.
         "verified": False,
     }
     for group, keys in REQUIRED_NUMBERS.items():

@@ -262,14 +262,14 @@ function profileCard(profile, fighter, path) {
 }
 
 
-// ---- Footer: warn when the stats are still placeholders ------------------------------
+// ---- Footer: warn if the fighter stats haven't been verified -------------------------
 
 fetch("/api/health")
   .then((resp) => resp.json())
   .then((health) => {
     if (health.data && !health.data.verified) {
       const note = document.getElementById("data-note");
-      note.textContent = "Note: fighter stats are placeholder values until they're verified against ufcstats.com.";
+      note.textContent = "Note: some fighter stats haven't been verified against ufc.com yet.";
       note.hidden = false;
     }
   })

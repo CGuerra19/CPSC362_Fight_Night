@@ -69,7 +69,7 @@ Any other matchup needs an API key, and the page will say so.
 
      and restart `python main.py`.
 
-A live analysis takes 20 to 60 seconds. Groq's free tier allows about one
+A live analysis takes about a minute (v3 averaged 65 seconds). Groq's free tier allows about one
 analysis per minute; a second one sooner may wait or show a "busy" message.
 
 ## How it works
@@ -125,9 +125,9 @@ versions and scores every result three ways:
 | Judge | Is it grounded, well reasoned, and clear? (1-5 each) | A second AI model (Qwen) that never sees which version wrote it |
 
 **Result:** v3 scored best (judge 4.93 out of 5, no forbidden claims, every
-reply right on the first try). v2's weight-class information stopped the
-model from ignoring huge size gaps, and v4's evidence rule made the
-reasoning worse, not better. Full write-up: [eval/REPORT.md](eval/REPORT.md);
+reply right on the first try). v2's stat explanations and weight classes
+ended v1's misreading of defense stats and made size gaps count, and v4's
+evidence rule made the reasoning worse, not better. Full write-up: [eval/REPORT.md](eval/REPORT.md);
 score tables: [eval/results/summary.md](eval/results/summary.md).
 
 Who would really win a fight is deliberately **not** scored. That measures

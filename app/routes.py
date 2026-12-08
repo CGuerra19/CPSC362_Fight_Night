@@ -15,7 +15,7 @@ bp = Blueprint("main", __name__)
 
 @bp.get("/")
 def index():
-    """Serve the single-page UI. Real markup lands in FNA-17."""
+    """Serve the single-page UI (FNA-17)."""
     return render_template("index.html")
 
 
