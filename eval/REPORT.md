@@ -91,6 +91,14 @@ Full per-case table, including every predicted winner:
    key_stats; they were found by searching the full output text afterwards
    (see Limitations).
 
+   One wording problem did show up in v3 and v4: the short description of
+   takedown defense was often "Opponent takedown defense percentage" (10
+   times), which sounds like the opponent's stat. Their full write-ups use
+   the stat correctly (e.g. "a solid 80% takedown defense"), so it is a
+   sloppy stock phrase rather than the backwards reading v1 made. v2 never
+   used it. A likely cause is v3's temperature 0, which makes the model
+   reuse the same wording every time.
+
 4. **v3 scored best overall.** It had the highest judge score (4.93) and
    reasoning score (4.9), no forbidden claims, and every reply in the right
    shape on the first try. Strict schema mode and temperature 0 made it the
