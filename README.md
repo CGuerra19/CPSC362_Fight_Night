@@ -15,7 +15,12 @@ each version actually improved. The write-up is in
 
 You need Python 3.10 or newer.
 
-**Linux / macOS**
+**Easiest: double-click launcher.** Download or unzip the project, then
+double-click `run.bat` (Windows) or `run.sh` (Linux / macOS). The first run
+sets everything up (about a minute), then the app opens in your browser in
+demo mode.
+
+**Or by hand, Linux / macOS**
 
 ```bash
 git clone https://github.com/CGuerra19/CPSC362_Fight_Night.git
@@ -27,7 +32,7 @@ cp .env.example .env
 python main.py
 ```
 
-**Windows (PowerShell)**
+**Or by hand, Windows (PowerShell)**
 
 ```powershell
 git clone https://github.com/CGuerra19/CPSC362_Fight_Night.git
@@ -175,6 +180,7 @@ Errors come back as `{"error": "<one plain sentence>"}`.
 
 ```
 main.py                 start the app: python main.py
+run.bat / run.sh         double-click launchers (set up + start the app)
 manage.py               fighter database command-line tool
 app/
   routes.py             web routes

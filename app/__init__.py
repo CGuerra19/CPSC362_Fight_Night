@@ -11,7 +11,7 @@ def create_app():
 
     app = Flask(__name__)
     app.config["LLM_PROVIDER"] = os.getenv("LLM_PROVIDER", "demo")
-    app.config["PIPELINE_VERSION"] = os.getenv("PIPELINE_VERSION", "v1")
+    app.config["PIPELINE_VERSION"] = os.getenv("PIPELINE_VERSION", "v3")
 
     from .routes import bp
 
